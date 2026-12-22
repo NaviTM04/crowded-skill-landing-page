@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 128">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1be4ff"/><stop offset="1" stop-color="#3d9bff"/></linearGradient></defs>
+  <g fill="none" stroke="url(#g)" stroke-width="2.500" stroke-linejoin="round">
+    <path d="M58 8 106 36V92L58 120 10 92V36Z"/>
+    <path stroke-width="1.500" opacity=".75" d="M58 8 34 36 10 36M58 8 82 36 106 36M34 36H82M58 120 34 92 10 92M58 120 82 92 106 92M34 92H82M34 36 10 64 34 92M82 36 106 64 82 92"/>
+  </g>
+  <g fill="#1be4ff"><circle cx="58" cy="8" r="5"/><circle cx="106" cy="36" r="5"/><circle cx="106" cy="92" r="5"/><circle cx="58" cy="120" r="5"/><circle cx="10" cy="92" r="5"/><circle cx="10" cy="36" r="5"/></g>
+  <!-- Letras CS como trazos: no dependen de ninguna fuente -->
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="bevel">
+    <path d="M54 51H39L32 58V70L39 77H54"/>
+    <path d="M85 51H69L64 56V60L68 64H80L84 68V72L79 77H63"/>
+  </g>
+</svg>
