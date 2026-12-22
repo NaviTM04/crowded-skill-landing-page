@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crowded Skill Studio | Webs, sistemas a medida e IA</title>
+  <meta name="description" content="Desarrollamos webs, sistemas a medida y soluciones con IA para optimizar procesos, automatizar tareas y generar más valor en tu negocio.">
+  <meta name="theme-color" content="#01030a">
+  <meta property="og:title" content="Crowded Skill Studio">
+  <meta property="og:description" content="Soluciones digitales que impulsan negocios: webs, sistemas a medida, automatización e IA.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- Iconos reutilizables -->
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-13h-7z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10l7 4 4 7zM21 3 10 14"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.2 3.1zM9 9c0 3.500 2.500 6 6 6l.8-1.800-2-1.100-1 .9c-1-.4-1.500-1-1.900-1.900l.9-1L10.800 8z"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></symbol>
+  </svg>
+
+  <!-- 1. NAVBAR -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__row">
+      <a class="brand" href="#inicio" aria-label="Crowded Skill Studio, inicio">
+        <img src="assets/logo.svg" alt="" width="58" height="64">
+        <span class="brand__name">Crowded Skill<span>Studio</span></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="menu" aria-label="Principal">
+        <a href="#inicio" aria-current="true">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn--primary btn--small" href="#contacto"><svg class="icon"><use href="#i-send"/></svg>Solicitar propuesta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- 2. HERO -->
+    <section class="hero" id="inicio">
+      <canvas class="hero__canvas" id="escena" aria-hidden="true"></canvas>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <ul class="pills">
+            <li><svg class="icon"><use href="#i-code"/></svg>Desarrollo de Software</li>
+            <li><svg class="icon"><use href="#i-bolt"/></svg>Automatización e IA</li>
+          </ul>
+          <p class="hero__welcome">Bienvenido a Crowded Skill Studio</p>
+          <h1>Soluciones digitales que <span>impulsan negocios</span></h1>
+          <p class="hero__lead">Desarrollamos webs, sistemas a medida y soluciones con IA para optimizar procesos, automatizar tareas y generar más valor en tu negocio.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#contacto"><svg class="icon"><use href="#i-send"/></svg>Hablemos de tu proyecto</a>
+            <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+        <div class="hero__slot" id="cubo"></div>
+      </div>
+      <a class="hero__scroll" href="#servicios" aria-label="Bajar a servicios"><svg class="icon"><use href="#i-down"/></svg></a>
+    </section>
+
+    <!-- 3. SERVICIOS -->
+    <section class="section" id="servicios">
+      <div class="wrap">
+        <div class="head">
+          <h2>Lo que podemos construir para ti</h2>
+          <p>Cuatro servicios que funcionan por separado y rinden más cuando trabajan juntos.</p>
+        </div>
+        <div class="services">
+          <article class="service service--wide">
+            <div class="service__text">
+              <h3>Desarrollo web</h3>
+              <p>Landing pages, sitios corporativos y tiendas en línea que cargan rápido, se ven bien en el celular y llevan a tus visitas a contactarte.</p>
+            </div>
+            <svg class="art" viewBox="0 0 320 210" aria-hidden="true">
+              <rect class="a-panel" x="10" y="12" width="238" height="176" rx="8"/>
+              <path class="a-line" d="M10 38h238"/>
+              <circle class="a-dot" cx="25" cy="25" r="3"/><circle class="a-dot" cx="37" cy="25" r="3"/>
+              <path class="a-strong" d="M30 66h96M30 82h64"/>
+              <path class="a-line" d="M30 102h84M30 113h70"/>
+              <rect class="a-fill" x="30" y="130" width="58" height="18" rx="4"/>
+              <path class="a-tint" d="m184 58 38 22v44l-38 22-38-22V80z"/>
+              <path class="a-line" d="m146 80 38 22 38-22M184 102v44"/>
+              <rect class="a-panel" x="232" y="70" width="70" height="128" rx="10"/>
+              <path class="a-tint" d="m267 88 18 10v21l-18 10-18-10V98z"/>
+              <path class="a-strong" d="M246 146h42"/><path class="a-line" d="M246 157h32"/>
+              <rect class="a-fill" x="246" y="170" width="42" height="12" rx="3"/>
+            </svg>
+          </article>
+
+          <article class="service">
+            <svg class="art" viewBox="0 0 320 170" aria-hidden="true">
+              <rect class="a-panel" x="10" y="10" width="300" height="150" rx="8"/>
+              <path class="a-line" d="M78 10v150M78 46h232"/>
+              <path class="a-strong" d="M26 34h34"/><path class="a-line" d="M26 58h34M26 78h28M26 98h34M26 118h24"/>
+              <path class="a-strong" d="M96 29h60"/><rect class="a-fill" x="252" y="21" width="42" height="15" rx="4"/>
+              <path class="a-line" d="M96 66h50M96 90h62M96 114h44M96 138h56M184 66h36M184 90h28M184 114h36M184 138h30"/>
+              <path class="a-cyan" d="M256 66h34M256 90h22M256 114h38M256 138h28"/>
+            </svg>
+            <div class="service__text">
+              <h3>Sistemas a medida</h3>
+              <p>Inventario, ventas, reservas o administración interna. El sistema se adapta a tu forma de trabajar, no al revés.</p>
+            </div>
+          </article>
+
+          <article class="service">
+            <svg class="art" viewBox="0 0 320 170" aria-hidden="true">
+              <path class="a-line" d="M78 85h50M184 74l48-34M184 85h48M184 96l48 34"/>
+              <rect class="a-panel" x="14" y="62" width="64" height="46" rx="8"/>
+              <path class="a-strong" d="M28 80h36"/><path class="a-line" d="M28 92h24"/>
+              <path class="a-tint" d="m156 53 28 16v32l-28 16-28-16V69z"/>
+              <path class="a-bolt" d="m159 68-13 19h9l-2 15 14-20h-9z"/>
+              <rect class="a-panel" x="232" y="22" width="74" height="34" rx="7"/><rect class="a-panel" x="232" y="68" width="74" height="34" rx="7"/><rect class="a-panel" x="232" y="114" width="74" height="34" rx="7"/>
+              <path class="a-cyan" d="m244 39 5 5 9-10M244 85l5 5 9-10M244 131l5 5 9-10"/>
+              <path class="a-line" d="M270 39h24M270 85h20M270 131h24"/>
+            </svg>
+            <div class="service__text">
+              <h3>Automatización</h3>
+              <p>Conectamos las herramientas que ya usas para que los reportes, avisos y registros repetitivos se hagan solos.</p>
+            </div>
+          </article>
+
+          <article class="service service--wide">
+            <div class="service__text">
+              <h3>Inteligencia artificial</h3>
+              <p>Asistentes que responden a tus clientes, clasifican documentos y consultan la información de tu empresa, integrados donde ya trabajas.</p>
+            </div>
+            <div class="chat" aria-hidden="true">
+              <p class="chat__in">¿Tienen citas para el jueves?</p>
+              <p class="chat__out">Sí, a las 10:00 y a las 16:30. ¿Cuál te reservo?</p>
+              <p class="chat__in">La de las 10:00, por favor.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. POR QUÉ ELEGIRNOS -->
+    <section class="section section--deep" id="por-que-elegirnos">
+      <div class="wrap why">
+        <div class="why__visual">
+          <div class="net" id="red" role="group" aria-label="Nuestros servicios conectados en un solo equipo">
+            <svg viewBox="-55 20 590 440" aria-hidden="true">
+              <path class="w-edge" d="M240 70 387 155V325L240 410 93 325V155Z"/>
+              <path class="w-spoke" data-i="0" pathLength="100" d="M240 70L240 165"/>
+              <path class="w-spoke" data-i="1" pathLength="100" d="M387 155L305 202"/>
+              <path class="w-spoke" data-i="2" pathLength="100" d="M387 325L305 278"/>
+              <path class="w-spoke" data-i="3" pathLength="100" d="M240 410L240 315"/>
+              <path class="w-spoke" data-i="4" pathLength="100" d="M93 325L175 278"/>
+              <path class="w-spoke" data-i="5" pathLength="100" d="M93 155L175 202"/>
+              <!-- Información que viaja por la red -->
+              <path class="w-flow w-flow--halo" pathLength="600" d="M240 70 387 155V325L240 410 93 325V155Z"/>
+              <path class="w-flow" pathLength="600" d="M240 70 387 155V325L240 410 93 325V155Z"/>
+              <path class="w-pulse w-pulse--halo" data-i="0" pathLength="100" d="M240 70L240 165"/>
+              <path class="w-pulse w-pulse--halo" data-i="1" pathLength="100" d="M387 155L305 202"/>
+              <path class="w-pulse w-pulse--halo" data-i="2" pathLength="100" d="M387 325L305 278"/>
+              <path class="w-pulse w-pulse--halo" data-i="3" pathLength="100" d="M240 410L240 315"/>
+              <path class="w-pulse w-pulse--halo" data-i="4" pathLength="100" d="M93 325L175 278"/>
+              <path class="w-pulse w-pulse--halo" data-i="5" pathLength="100" d="M93 155L175 202"/>
+              <path class="w-pulse" data-i="0" pathLength="100" d="M240 70L240 165"/>
+              <path class="w-pulse" data-i="1" pathLength="100" d="M387 155L305 202"/>
+              <path class="w-pulse" data-i="2" pathLength="100" d="M387 325L305 278"/>
+              <path class="w-pulse" data-i="3" pathLength="100" d="M240 410L240 315"/>
+              <path class="w-pulse" data-i="4" pathLength="100" d="M93 325L175 278"/>
+              <path class="w-pulse" data-i="5" pathLength="100" d="M93 155L175 202"/>
+              <path class="w-burst" data-i="0" pathLength="100" d="M240 70L240 165"/>
+              <path class="w-burst" data-i="1" pathLength="100" d="M387 155L305 202"/>
+              <path class="w-burst" data-i="2" pathLength="100" d="M387 325L305 278"/>
+              <path class="w-burst" data-i="3" pathLength="100" d="M240 410L240 315"/>
+              <path class="w-burst" data-i="4" pathLength="100" d="M93 325L175 278"/>
+              <path class="w-burst" data-i="5" pathLength="100" d="M93 155L175 202"/>
+              <path class="w-core" d="m240 165 65 37v76l-65 37-65-37v-76z"/>
+              <text class="w-cs" x="240" y="262">CS</text>
+            </svg>
+            <button class="node node--up" type="button" data-i="0" style="left:50.00%;top:11.36%" aria-describedby="red-diseno"><span>Diseño</span></button>
+            <div class="tip" role="tooltip" id="red-diseno"><strong>Diseño</strong><p>Diseñamos las pantallas de tu web o sistema y las ajustamos contigo antes de programar.</p></div>
+            <button class="node node--right" type="button" data-i="1" style="left:74.92%;top:30.68%" aria-describedby="red-web"><span>Web</span></button>
+            <div class="tip" role="tooltip" id="red-web"><strong>Web</strong><p>Creamos landing pages, sitios corporativos y tiendas en línea rápidas y listas para el celular.</p></div>
+            <button class="node node--right-low" type="button" data-i="2" style="left:74.92%;top:69.32%" aria-describedby="red-sistemas"><span>Sistemas</span></button>
+            <div class="tip" role="tooltip" id="red-sistemas"><strong>Sistemas</strong><p>Desarrollamos sistemas a medida para inventario, ventas, reservas o administración interna.</p></div>
+            <button class="node node--down" type="button" data-i="3" style="left:50.00%;top:88.64%" aria-describedby="red-datos"><span>Datos</span></button>
+            <div class="tip" role="tooltip" id="red-datos"><strong>Datos</strong><p>Reunimos la información de tu negocio en una base de datos ordenada, lista para consultas y reportes.</p></div>
+            <button class="node node--left-low" type="button" data-i="4" style="left:25.08%;top:69.32%" aria-describedby="red-automatizacion"><span>Automatización</span></button>
+            <div class="tip" role="tooltip" id="red-automatizacion"><strong>Automatización</strong><p>Conectamos las herramientas que ya usas para que avisos, reportes y registros se hagan solos.</p></div>
+            <button class="node node--left" type="button" data-i="5" style="left:25.08%;top:30.68%" aria-describedby="red-ia"><span>IA</span></button>
+            <div class="tip" role="tooltip" id="red-ia"><strong>IA</strong><p>Integramos asistentes que responden a tus clientes y consultan la información de tu empresa.</p></div>
+          </div>
+        </div>
+        <div>
+          <h2>¿Por qué elegirnos?</h2>
+          <dl class="reasons">
+            <div><dt>Todo en un solo equipo</dt><dd>Diseño, desarrollo, automatización e IA bajo el mismo techo. No tienes que coordinar a varios proveedores.</dd></div>
+            <div><dt>Primero tu negocio, después la tecnología</dt><dd>Empezamos por entender qué te quita tiempo o ventas, y elegimos las herramientas a partir de ahí.</dd></div>
+            <div><dt>Ves avances durante el proyecto</dt><dd>Revisas versiones que ya funcionan y opinas a tiempo, sin esperar a la entrega final.</dd></div>
+            <div><dt>Preparado para crecer</dt><dd>Lo que construimos hoy admite nuevas funciones mañana sin empezar de cero.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. METODOLOGÍA -->
+    <section class="section" id="metodologia">
+      <div class="wrap">
+        <div class="head">
+          <h2>De la idea a la entrega</h2>
+          <p>Cinco etapas. En cada una sabes qué estamos haciendo y qué recibes.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>1. Idea</h3><p>Conversamos sobre tu negocio, el problema y lo que quieres lograr.</p><p class="steps__out">Recibes un objetivo claro</p></li>
+          <li><h3>2. Propuesta</h3><p>Definimos alcance, tiempos y costo antes de escribir código.</p><p class="steps__out">Recibes un plan por escrito</p></li>
+          <li><h3>3. Diseño</h3><p>Damos forma a las pantallas y las ajustamos contigo.</p><p class="steps__out">Recibes un diseño aprobado</p></li>
+          <li><h3>4. Desarrollo</h3><p>Construimos por partes y probamos cada una.</p><p class="steps__out">Recibes avances que funcionan</p></li>
+          <li><h3>5. Entrega</h3><p>Publicamos, te enseñamos a usarlo y resolvemos dudas.</p><p class="steps__out">Recibes tu proyecto en marcha</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. SOBRE NOSOTROS -->
+    <section class="section section--deep" id="nosotros">
+      <div class="wrap">
+        <h2 class="about__title">Unimos múltiples habilidades y tecnologías en un solo lugar</h2>
+        <div class="about">
+          <p class="about__intro">Crowded Skill Studio es un estudio de desarrollo de software. Nuestro nombre dice cómo trabajamos: muchas habilidades reunidas alrededor de un mismo proyecto, desde una landing page hasta un sistema completo con IA.</p>
+          <div><h3>Misión</h3><p>Ayudar a los negocios a trabajar mejor con soluciones digitales claras, útiles y hechas a su medida.</p></div>
+          <div><h3>Visión</h3><p>Ser el estudio al que las empresas acuden cuando quieren convertir una idea en tecnología que funciona.</p></div>
+        </div>
+        <div class="team">
+          <h3>El equipo</h3>
+          <ul>
+            <li><strong>Diseño</strong>Interfaces claras y fáciles de usar</li>
+            <li><strong>Desarrollo</strong>Webs, sistemas y bases de datos</li>
+            <li><strong>Automatización e IA</strong>Integraciones y asistentes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TECNOLOGÍAS -->
+    <section class="section" id="tecnologias">
+      <div class="wrap tech">
+        <div class="head head--side">
+          <h2>Tecnologías con las que trabajamos</h2>
+          <p>Elegimos la combinación según lo que tu proyecto necesita.</p>
+          <div class="tower" id="torre" aria-hidden="true">
+            <svg viewBox="50 20 300 372">
+              <!-- Entrega -->
+              <g class="slab" style="--k:0"><g class="slab__body" data-i="4">
+                <path class="slab__side" d="M70 310 200 372 330 310V323L200 385 70 323ZM200 372V385"/>
+                <path class="slab__top" d="M200 248 330 310 200 372 70 310Z"/>
+                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 310)" d="M-28 2-8 22 28-20"/>
+                <path class="slab__flash" d="M200 248 330 310 200 372 70 310Z"/>
+              </g></g>
+              <!-- Automatización e IA -->
+              <g class="slab" style="--k:1"><g class="slab__body" data-i="3">
+                <path class="slab__side" d="M70 255 200 317 330 255V268L200 330 70 268ZM200 317V330"/>
+                <path class="slab__top" d="M200 193 330 255 200 317 70 255Z"/>
+                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 255)" d="M6-32-22 6H-2L-8 32 22-8H2Z"/>
+                <path class="slab__flash" d="M200 193 330 255 200 317 70 255Z"/>
+              </g></g>
+              <!-- Datos -->
+              <g class="slab" style="--k:2"><g class="slab__body" data-i="2">
+                <path class="slab__side" d="M70 200 200 262 330 200V213L200 275 70 213ZM200 262V275"/>
+                <path class="slab__top" d="M200 138 330 200 200 262 70 200Z"/>
+                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 200)" d="M-30-26H30V26H-30ZM-30-8H30M-30 9H30M-8-26V26"/>
+                <path class="slab__flash" d="M200 138 330 200 200 262 70 200Z"/>
+              </g></g>
+              <!-- Servidor -->
+              <g class="slab" style="--k:3"><g class="slab__body" data-i="1">
+                <path class="slab__side" d="M70 145 200 207 330 145V158L200 220 70 158ZM200 207V220"/>
+                <path class="slab__top" d="M200 83 330 145 200 207 70 145Z"/>
+                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 145)" d="M-30-26H30V-4H-30ZM-30 6H30V28H-30ZM-19-15H-9M-19 17H-9"/>
+                <path class="slab__flash" d="M200 83 330 145 200 207 70 145Z"/>
+              </g></g>
+              <!-- Interfaz -->
+              <g class="slab" style="--k:4"><g class="slab__body" data-i="0">
+                <path class="slab__side" d="M70 90 200 152 330 90V103L200 165 70 103ZM200 152V165"/>
+                <path class="slab__top" d="M200 28 330 90 200 152 70 90Z"/>
+                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 90)" d="M-30-26H30V26H-30ZM-30-11H30"/>
+                <path class="slab__flash" d="M200 28 330 90 200 152 70 90Z"/>
+              </g></g>
+              <!-- Pulsos que suben y bajan por las esquinas -->
+              <g class="tower__wires">
+                <path class="rail" pathLength="100" d="M70 90V310"/>
+                <path class="rail" pathLength="100" d="M200 165V385"/>
+                <path class="rail" pathLength="100" d="M330 90V310"/>
+                <path class="beam" pathLength="100" d="M70 90V310"/>
+                <path class="beam" pathLength="100" d="M200 165V385"/>
+                <path class="beam" pathLength="100" d="M330 90V310"/>
+              </g>
+              <!-- Zonas sensibles fijas: no se mueven con las placas -->
+              <path class="slab-hit" data-i="4" d="M200 248 330 310V323L200 385 70 323V310Z"/>
+              <path class="slab-hit" data-i="3" d="M200 193 330 255V268L200 330 70 268V255Z"/>
+              <path class="slab-hit" data-i="2" d="M200 138 330 200V213L200 275 70 213V200Z"/>
+              <path class="slab-hit" data-i="1" d="M200 83 330 145V158L200 220 70 158V145Z"/>
+              <path class="slab-hit" data-i="0" d="M200 28 330 90V103L200 165 70 103V90Z"/>
+            </svg>
+          </div>
+        </div>
+        <dl class="stack">
+          <div><dt>Interfaz</dt><dd><span>HTML y CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span></dd></div>
+          <div><dt>Servidor</dt><dd><span>Node.js</span><span>Python</span><span>API REST</span></dd></div>
+          <div><dt>Datos</dt><dd><span>PostgreSQL</span><span>MySQL</span><span>Firebase</span></dd></div>
+          <div><dt>Automatización e IA</dt><dd><span>n8n</span><span>Claude</span><span>OpenAI</span></dd></div>
+          <div><dt>Entrega</dt><dd><span>Git</span><span>Docker</span><span>Vercel</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 8. CONTACTO -->
+    <section class="section section--deep" id="contacto">
+      <div class="wrap contact">
+        <div>
+          <h2>Cuéntanos qué quieres construir</h2>
+          <p class="contact__lead">Con unas líneas basta para empezar. Si aún no tienes todo definido, lo aclaramos juntos.</p>
+          <ul class="channels">
+            <li><a data-channel="whatsapp"><svg class="icon"><use href="#i-chat"/></svg><span><strong>WhatsApp</strong><span data-value>Número por confirmar</span></span></a></li>
+            <li><a data-channel="instagram"><svg class="icon"><use href="#i-insta"/></svg><span><strong>Instagram</strong><span data-value>@crowded.skill</span></span></a></li>
+          </ul>
+        </div>
+        <form class="form" id="form" novalidate>
+          <div class="field"><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required aria-describedby="e-nombre"><p class="error" id="e-nombre"></p></div>
+          <div class="field"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="e-correo"><p class="error" id="e-correo"></p></div>
+          <div class="field field--full"><label for="servicio">¿Qué necesitas?</label>
+            <select id="servicio" name="servicio">
+              <option>Desarrollo web</option><option>Sistema a medida</option><option>Automatización</option><option>Inteligencia artificial</option><option>Aún no lo sé</option>
+            </select></div>
+          <div class="field field--full"><label for="mensaje">Tu proyecto</label><textarea id="mensaje" name="mensaje" rows="5" required aria-describedby="e-mensaje"></textarea><p class="error" id="e-mensaje"></p></div>
+          <div class="actions field--full">
+            <button class="btn btn--primary" type="submit"><svg class="icon"><use href="#i-chat"/></svg>Enviar por WhatsApp</button>
+          </div>
+          <p class="form__status field--full" id="estado" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Crowded Skill Studio, volver al inicio">
+          <img src="assets/logo.svg" alt="" width="58" height="64">
+          <span class="brand__name">Crowded Skill<span>Studio</span></span>
+        </a>
+        <p>Webs, sistemas a medida, automatización e inteligencia artificial.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <h2>Enlaces</h2>
+        <a href="#servicios">Servicios</a><a href="#metodologia">Metodología</a><a href="#nosotros">Nosotros</a><a href="#tecnologias">Tecnologías</a>
+      </nav>
+      <div class="footer__contact">
+        <h2>Contacto</h2>
+        <a data-channel="whatsapp" data-optional><span data-value></span></a>
+        <a data-channel="instagram">Instagram</a>
+        <a href="#contacto">Formulario</a>
+      </div>
+    </div>
+    <p class="wrap footer__legal">© <span id="anio">2026</span> Crowded Skill Studio</p>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp. Sin número en config.js, lleva a Contacto -->
+  <a class="wa" id="wa" href="#contacto" data-channel="whatsapp" data-text="Hola, vi su página y quiero hablar de un proyecto." aria-label="Escríbenos por WhatsApp">
+    <span class="wa__label" aria-hidden="true">Escríbenos por WhatsApp</span>
+    <svg class="wa__hex" viewBox="0 0 72 80" aria-hidden="true">
+      <path class="wa__shape" d="M36 5 67 22.500V57.500L36 75 5 57.500V22.500Z"/>
+      <g class="wa__nodes"><circle cx="36" cy="5" r="3.500"/><circle cx="67" cy="22.500" r="3.500"/><circle cx="67" cy="57.500" r="3.500"/><circle cx="36" cy="75" r="3.500"/><circle cx="5" cy="57.500" r="3.500"/><circle cx="5" cy="22.500" r="3.500"/></g>
+      <path class="wa__icon" transform="translate(20 24) scale(1.333)" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="js/config.js"></script>
+  <script src="js/escena.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
