@@ -28,7 +28,10 @@ El formulario no guarda mensajes: abre WhatsApp con el texto ya escrito.
 | `css/styles.css` | Estilos, diseño adaptable y animaciones |
 | `js/config.js` | Datos de contacto |
 | `js/escena.js` | Cubo 3D y redes del inicio (Canvas 2D) |
-| `js/main.js` | Menú, formulario, red de servicios, torre de tecnologías y animaciones |
+| `js/nosotros.js` | Cubo que se arma con cubitos en "Nosotros" (Canvas 2D) |
+| `js/servicios.js` | Demostraciones animadas de los cuatro servicios |
+| `js/red.js` | Red de "¿Por qué elegirnos?" y sus cuatro razones |
+| `js/main.js` | Menú, formulario, torre de tecnologías y animaciones |
 | `assets/logo.svg` | Logo |
 
 Las animaciones se desactivan si el visitante tiene activada la opción "reducir movimiento" en su sistema.
