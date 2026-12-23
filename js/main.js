@@ -62,41 +62,6 @@
   addEventListener("resize", toggleWa);
   toggleWa();
 
-  /* ---------- Red de servicios ---------- */
-  const net = document.getElementById("red");
-  const nodes = [...net.querySelectorAll(".node")];
-  const showNode = (node) => {
-    net.classList.toggle("has-active", !!node);
-    net.querySelectorAll(".is-on").forEach((el) => el.classList.remove("is-on"));
-    if (!node) return;
-    net.querySelectorAll(`.w-spoke[data-i="${node.dataset.i}"], .w-burst[data-i="${node.dataset.i}"]`)
-      .forEach((el) => el.classList.add("is-on"));
-
-    // La viñeta sale hacia afuera del gráfico y cambia de lado si no cabe en pantalla.
-    const tip = document.getElementById(node.getAttribute("aria-describedby"));
-    const box = net.getBoundingClientRect(), area = net.parentElement.getBoundingClientRect(), r = node.getBoundingClientRect();
-    const x = r.left + r.width / 2, y = r.top + r.height / 2, gap = 28;
-    const fitsAbove = y - gap - tip.offsetHeight > nav.offsetHeight + 8;
-    const fitsBelow = y + gap + tip.offsetHeight < innerHeight - 8;
-    const below = y > box.top + box.height / 2 ? fitsBelow || !fitsAbove : !fitsAbove;
-    const left = Math.max(area.left, Math.min(x - tip.offsetWidth / 2, area.right - tip.offsetWidth));
-    tip.style.left = `${left - box.left}px`;
-    tip.style.top = `${(below ? y + gap : y - gap - tip.offsetHeight) - box.top}px`;
-    tip.style.setProperty("--caret", `${x - left}px`);
-    tip.classList.toggle("is-below", below);
-    tip.classList.add("is-on");
-    node.classList.add("is-on");
-  };
-  nodes.forEach((node) => {
-    node.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && showNode(node));
-    node.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && showNode(null));
-    node.addEventListener("focus", () => showNode(node));
-    node.addEventListener("blur", () => showNode(null));
-    node.addEventListener("click", () => showNode(node));
-  });
-  document.addEventListener("pointerdown", (e) => !e.target.closest(".node") && showNode(null));
-  document.addEventListener("keydown", (e) => e.key === "Escape" && showNode(null));
-
   /* ---------- Torre de tecnologías ---------- */
   const tech = document.querySelector(".tech");
   const tower = document.getElementById("torre");
@@ -107,10 +72,7 @@
     tech.classList.toggle("has-active", i !== null);
     rows.forEach((row, n) => row.classList.toggle("is-on", n === i));
     slabs.forEach((slab) => {
-      const n = +slab.dataset.i;
-      slab.classList.toggle("is-on", n === i);
-      // Las placas de encima se levantan para dejar ver la elegida.
-      slab.classList.toggle("is-lifted", i !== null && n < i);
+      slab.classList.toggle("is-on", +slab.dataset.i === i);
     });
   };
   const bindLayer = (el, i) => {
@@ -122,24 +84,33 @@
   hits.forEach((hit) => bindLayer(hit, +hit.dataset.i));
   document.addEventListener("pointerdown", (e) => !e.target.closest(".slab-hit, .stack > div") && showLayer(null));
 
-  // El pulso recorre la torre de abajo hacia arriba y vuelve; cada placa destella a su paso.
+  // La luz sube por la torre; en cada piso se desvía hacia su fila y al final enciende el cubo CS.
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    const loop = { duration: 5200, iterations: Infinity };
+    const loop = { duration: 6500, iterations: Infinity };
+    const climb = 0.55, floors = 0.418; // fracción del ciclo hasta la cima y hasta el último piso
     tower.querySelectorAll(".beam").forEach((beam) =>
-      beam.animate({ strokeDashoffset: [-94, 6, -94] }, loop));
+      beam.animate({ strokeDashoffset: [10, -102, -102], offset: [0, climb, 1] }, loop));
     slabs.forEach((slab) => {
-      const level = slab.dataset.i / 4;
-      const opacity = Array.from({ length: 53 }, (_, k) =>
-        Math.max(0, 1 - Math.abs(Math.abs(1 - (k / 52) * 2) - level) * 6));
-      slab.querySelector(".slab__flash").animate({ opacity }, loop);
+      const i = +slab.dataset.i, at = 0.02 + ((4 - i) / 4) * floors;
+      const peak = (end) => [0, at, at + 0.015, end, 1];
+      slab.querySelector(".slab__flash").animate({ opacity: [0, 0, 1, 0, 0], offset: peak(at + 0.16) }, loop);
+      rows[i].animate(
+        { opacity: [0, 0, 1, 1, 0, 0], left: ["-20px", "-20px", "-20px", "calc(var(--wire) - 46px)", "calc(var(--wire) - 46px)", "calc(var(--wire) - 46px)"], offset: [0, at, at + 0.01, at + 0.08, at + 0.1, 1] },
+        { ...loop, pseudoElement: "::after" });
+      rows[i].querySelectorAll("dd span").forEach((tag, n) => {
+        const on = at + 0.08 + n * 0.012;
+        tag.animate({ color: ["#f3f9ff", "#f3f9ff", "#1be4ff", "#f3f9ff", "#f3f9ff"], offset: [0, on, on + 0.015, on + 0.17, 1] }, loop);
+      });
     });
+    tower.querySelector(".cap").animate(
+      { filter: [0.55, 0.55, 1, 0.55, 0.55].map((o, n) => `drop-shadow(0 0 ${n === 2 ? 30 : 14}px rgb(27 180 255 / ${o}))`), offset: [0, climb - 0.02, climb + 0.02, climb + 0.25, 1] }, loop);
   }
 
   /* ---------- Aparición al bajar ---------- */
   // Sin JavaScript o con "reducir movimiento" activo, todo se muestra directamente.
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const groups = [
-      ".head", ".service", ".why__visual", ".why h2", ".reasons > div", ".about__title", ".about > *",
+      ".head", ".service", ".why__visual", ".why h2", ".reasons > li", ".about__title", ".about > *",
       ".team", ".stack > div", ".contact > div > h2, .contact__lead", ".channels li", ".form", ".footer__grid > *",
     ];
     const items = groups.flatMap((selector) =>
@@ -154,6 +125,43 @@
     const stepItems = [...steps.children];
     document.documentElement.classList.add("anima");
 
+    /* Etapas: cada pantalla dibuja su avance cuando la línea llega a ella */
+    const wide = matchMedia("(min-width: 900px)");
+    const play = (li) => { li.classList.remove("is-live"); void li.offsetWidth; li.classList.add("is-live"); };
+    let timers = [];
+    // Solo desde aquí el CSS oculta los dibujos: si este código no corre, se ven completos.
+    steps.classList.add("has-shots");
+    const live = (li, wait) => timers.push(setTimeout(() => li.classList.contains("is-live") || play(li), wait));
+    new MutationObserver(() => {
+      if (wide.matches) { if (steps.classList.contains("is-in")) stepItems.forEach((li, i) => live(li, 250 + i * 420)); }
+      else stepItems.forEach((li) => li.classList.contains("is-in") && live(li, 250));
+    }).observe(steps, { attributes: true, attributeFilter: ["class"], subtree: true });
+    stepItems.forEach((li) => {
+      const on = () => {
+        if (li.classList.contains("is-on") || !li.classList.contains("is-live")) return;
+        stepItems.forEach((other) => other.classList.toggle("is-on", other === li));
+        play(li);
+      };
+      li.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && on());
+      li.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && li.classList.remove("is-on"));
+      li.addEventListener("click", on);
+    });
+
+    // Un pulso recorre la ruta y enciende cada pantalla a su paso.
+    const pulse = document.querySelector(".route__pulse");
+    let routeSeen = false;
+    new IntersectionObserver(([e]) => { routeSeen = e.isIntersecting; }).observe(steps);
+    setInterval(() => {
+      if (!routeSeen || document.hidden || !stepItems.every((li) => li.classList.contains("is-live"))) return;
+      const travel = 3600;
+      const stops = stepItems.map((li) =>
+        `${li.offsetLeft + 7}px ${li.offsetTop + parseFloat(getComputedStyle(li, "::before").top) + 7}px`);
+      pulse.animate({ translate: stops }, travel);
+      pulse.animate({ opacity: [0, 1, 1, 0], offset: [0, 0.04, 0.96, 1] }, travel);
+      stepItems.forEach((li, i) => li.querySelector(".shot__bg").animate(
+        { stroke: ["#1be4ff", "#2a5a80"] }, { duration: 1100, delay: (i / 4) * travel, easing: "ease-out" }));
+    }, 7500);
+
     const show = (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("is-in"));
     const onEnter = new IntersectionObserver(show, { rootMargin: "0px 0px -8% 0px" });
     [...items, ...stepItems].forEach((el) => onEnter.observe(el));
@@ -166,8 +174,10 @@
     addEventListener("scroll", () => {
       if (scrollY > 10) return;
       [...items, ...stepItems, steps, tower].forEach((el) => {
-        if (el.getBoundingClientRect().top > innerHeight) el.classList.remove("is-in");
+        if (el.getBoundingClientRect().top > innerHeight) el.classList.remove("is-in", "is-live");
       });
+      timers.forEach(clearTimeout);
+      timers = [];
     }, { passive: true });
   }
 
