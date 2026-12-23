@@ -12,8 +12,9 @@
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&family=Jersey+15&display=swap" rel="stylesheet">
+  <!-- Al cambiar CSS o JS, sube el número de ?v= para que el navegador no use la copia vieja -->
+  <link rel="stylesheet" href="css/styles.css?v=9">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -79,70 +80,85 @@
           <p>Cuatro servicios que funcionan por separado y rinden más cuando trabajan juntos.</p>
         </div>
         <div class="services">
+          <!-- Las cuatro demostraciones cuentan una misma reserva; las mueve js/servicios.js -->
           <article class="service service--wide">
             <div class="service__text">
+              <svg class="service__icon" viewBox="0 0 11 11" aria-hidden="true"><path d="M0 0h1.04v1.04h-1.04zM1 0h1.04v1.04h-1.04zM2 0h1.04v1.04h-1.04zM3 0h1.04v1.04h-1.04zM4 0h1.04v1.04h-1.04zM5 0h1.04v1.04h-1.04zM6 0h1.04v1.04h-1.04zM7 0h1.04v1.04h-1.04zM8 0h1.04v1.04h-1.04zM9 0h1.04v1.04h-1.04zM10 0h1.04v1.04h-1.04zM0 1h1.04v1.04h-1.04zM2 1h1.04v1.04h-1.04zM4 1h1.04v1.04h-1.04zM10 1h1.04v1.04h-1.04zM0 2h1.04v1.04h-1.04zM1 2h1.04v1.04h-1.04zM2 2h1.04v1.04h-1.04zM3 2h1.04v1.04h-1.04zM4 2h1.04v1.04h-1.04zM5 2h1.04v1.04h-1.04zM6 2h1.04v1.04h-1.04zM7 2h1.04v1.04h-1.04zM8 2h1.04v1.04h-1.04zM9 2h1.04v1.04h-1.04zM10 2h1.04v1.04h-1.04zM0 3h1.04v1.04h-1.04zM10 3h1.04v1.04h-1.04zM0 4h1.04v1.04h-1.04zM2 4h1.04v1.04h-1.04zM3 4h1.04v1.04h-1.04zM4 4h1.04v1.04h-1.04zM5 4h1.04v1.04h-1.04zM10 4h1.04v1.04h-1.04zM0 5h1.04v1.04h-1.04zM10 5h1.04v1.04h-1.04zM0 6h1.04v1.04h-1.04zM2 6h1.04v1.04h-1.04zM3 6h1.04v1.04h-1.04zM6 6h1.04v1.04h-1.04zM7 6h1.04v1.04h-1.04zM8 6h1.04v1.04h-1.04zM10 6h1.04v1.04h-1.04zM0 7h1.04v1.04h-1.04zM6 7h1.04v1.04h-1.04zM7 7h1.04v1.04h-1.04zM8 7h1.04v1.04h-1.04zM10 7h1.04v1.04h-1.04zM0 8h1.04v1.04h-1.04zM2 8h1.04v1.04h-1.04zM3 8h1.04v1.04h-1.04zM6 8h1.04v1.04h-1.04zM7 8h1.04v1.04h-1.04zM8 8h1.04v1.04h-1.04zM10 8h1.04v1.04h-1.04zM0 9h1.04v1.04h-1.04zM10 9h1.04v1.04h-1.04zM0 10h1.04v1.04h-1.04zM1 10h1.04v1.04h-1.04zM2 10h1.04v1.04h-1.04zM3 10h1.04v1.04h-1.04zM4 10h1.04v1.04h-1.04zM5 10h1.04v1.04h-1.04zM6 10h1.04v1.04h-1.04zM7 10h1.04v1.04h-1.04zM8 10h1.04v1.04h-1.04zM9 10h1.04v1.04h-1.04zM10 10h1.04v1.04h-1.04z"/></svg>
               <h3>Desarrollo web</h3>
               <p>Landing pages, sitios corporativos y tiendas en línea que cargan rápido, se ven bien en el celular y llevan a tus visitas a contactarte.</p>
+              <a class="service__link" href="#contacto" data-service="Desarrollo web">Quiero esto<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8H9V4.400L2.400 11 1 9.600 7.600 3H3z"/></svg></a>
             </div>
-            <svg class="art" viewBox="0 0 320 210" aria-hidden="true">
-              <rect class="a-panel" x="10" y="12" width="238" height="176" rx="8"/>
-              <path class="a-line" d="M10 38h238"/>
-              <circle class="a-dot" cx="25" cy="25" r="3"/><circle class="a-dot" cx="37" cy="25" r="3"/>
-              <path class="a-strong" d="M30 66h96M30 82h64"/>
-              <path class="a-line" d="M30 102h84M30 113h70"/>
-              <rect class="a-fill" x="30" y="130" width="58" height="18" rx="4"/>
-              <path class="a-tint" d="m184 58 38 22v44l-38 22-38-22V80z"/>
-              <path class="a-line" d="m146 80 38 22 38-22M184 102v44"/>
-              <rect class="a-panel" x="232" y="70" width="70" height="128" rx="10"/>
-              <path class="a-tint" d="m267 88 18 10v21l-18 10-18-10V98z"/>
-              <path class="a-strong" d="M246 146h42"/><path class="a-line" d="M246 157h32"/>
-              <rect class="a-fill" x="246" y="170" width="42" height="12" rx="3"/>
-            </svg>
+            <div class="demo" aria-hidden="true">
+              <div class="ui ui--web">
+                <div class="ui__bar"><i></i><i></i><i></i><span>Tu negocio</span></div>
+                <div class="ui__body">
+                  <b>Reserva tu cita</b>
+                  <div class="chips"><span>Mié</span><span class="pick" style="--s:.8s" data-click>Jue</span><span>Vie</span></div>
+                  <div class="chips"><span>09:00</span><span class="pick" style="--s:1.6s" data-click>10:00</span><span>11:00</span><span>16:30</span></div>
+                  <div class="book" data-click><span>Reservar</span><span class="book__ok">Cita reservada</span></div>
+                </div>
+                <svg class="cursor" viewBox="0 0 16 20"><path d="M1 1v15l4-3.500L8 19l3-1.500-3-6h5.500z"/></svg>
+              </div>
+              <p class="demo__caption"><span>1</span>Un cliente reserva en tu web</p>
+            </div>
           </article>
-
           <article class="service">
-            <svg class="art" viewBox="0 0 320 170" aria-hidden="true">
-              <rect class="a-panel" x="10" y="10" width="300" height="150" rx="8"/>
-              <path class="a-line" d="M78 10v150M78 46h232"/>
-              <path class="a-strong" d="M26 34h34"/><path class="a-line" d="M26 58h34M26 78h28M26 98h34M26 118h24"/>
-              <path class="a-strong" d="M96 29h60"/><rect class="a-fill" x="252" y="21" width="42" height="15" rx="4"/>
-              <path class="a-line" d="M96 66h50M96 90h62M96 114h44M96 138h56M184 66h36M184 90h28M184 114h36M184 138h30"/>
-              <path class="a-cyan" d="M256 66h34M256 90h22M256 114h38M256 138h28"/>
-            </svg>
+            <div class="demo" aria-hidden="true">
+              <div class="ui ui--agenda">
+                <div class="ui__bar"><i></i><i></i><i></i><span>Agenda del jueves</span></div>
+                <ul>
+                  <li><time>09:00</time><span>Consulta</span><em>Confirmada</em></li>
+                  <li class="entry"><time>10:00</time><span class="entry__free">Libre</span><span class="entry__new">Reserva web</span><em>Confirmada</em></li>
+                  <li class="is-free"><time>11:00</time><span>Libre</span></li>
+                  <li class="is-free"><time>16:30</time><span>Libre</span></li>
+                </ul>
+              </div>
+              <p class="demo__caption"><span>2</span>La cita entra sola en tu agenda</p>
+            </div>
             <div class="service__text">
+              <svg class="service__icon" viewBox="0 0 11 11" aria-hidden="true"><path d="M4 0h1.04v1.04h-1.04zM5 0h1.04v1.04h-1.04zM6 0h1.04v1.04h-1.04zM1 1h1.04v1.04h-1.04zM4 1h1.04v1.04h-1.04zM5 1h1.04v1.04h-1.04zM6 1h1.04v1.04h-1.04zM9 1h1.04v1.04h-1.04zM2 2h1.04v1.04h-1.04zM3 2h1.04v1.04h-1.04zM4 2h1.04v1.04h-1.04zM5 2h1.04v1.04h-1.04zM6 2h1.04v1.04h-1.04zM7 2h1.04v1.04h-1.04zM8 2h1.04v1.04h-1.04zM2 3h1.04v1.04h-1.04zM3 3h1.04v1.04h-1.04zM7 3h1.04v1.04h-1.04zM8 3h1.04v1.04h-1.04zM0 4h1.04v1.04h-1.04zM1 4h1.04v1.04h-1.04zM2 4h1.04v1.04h-1.04zM8 4h1.04v1.04h-1.04zM9 4h1.04v1.04h-1.04zM10 4h1.04v1.04h-1.04zM0 5h1.04v1.04h-1.04zM1 5h1.04v1.04h-1.04zM2 5h1.04v1.04h-1.04zM8 5h1.04v1.04h-1.04zM9 5h1.04v1.04h-1.04zM10 5h1.04v1.04h-1.04zM0 6h1.04v1.04h-1.04zM1 6h1.04v1.04h-1.04zM2 6h1.04v1.04h-1.04zM8 6h1.04v1.04h-1.04zM9 6h1.04v1.04h-1.04zM10 6h1.04v1.04h-1.04zM2 7h1.04v1.04h-1.04zM3 7h1.04v1.04h-1.04zM7 7h1.04v1.04h-1.04zM8 7h1.04v1.04h-1.04zM2 8h1.04v1.04h-1.04zM3 8h1.04v1.04h-1.04zM4 8h1.04v1.04h-1.04zM5 8h1.04v1.04h-1.04zM6 8h1.04v1.04h-1.04zM7 8h1.04v1.04h-1.04zM8 8h1.04v1.04h-1.04zM1 9h1.04v1.04h-1.04zM4 9h1.04v1.04h-1.04zM5 9h1.04v1.04h-1.04zM6 9h1.04v1.04h-1.04zM9 9h1.04v1.04h-1.04zM4 10h1.04v1.04h-1.04zM5 10h1.04v1.04h-1.04zM6 10h1.04v1.04h-1.04z"/></svg>
               <h3>Sistemas a medida</h3>
               <p>Inventario, ventas, reservas o administración interna. El sistema se adapta a tu forma de trabajar, no al revés.</p>
+              <a class="service__link" href="#contacto" data-service="Sistema a medida">Quiero esto<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8H9V4.400L2.400 11 1 9.600 7.600 3H3z"/></svg></a>
             </div>
           </article>
-
           <article class="service">
-            <svg class="art" viewBox="0 0 320 170" aria-hidden="true">
-              <path class="a-line" d="M78 85h50M184 74l48-34M184 85h48M184 96l48 34"/>
-              <rect class="a-panel" x="14" y="62" width="64" height="46" rx="8"/>
-              <path class="a-strong" d="M28 80h36"/><path class="a-line" d="M28 92h24"/>
-              <path class="a-tint" d="m156 53 28 16v32l-28 16-28-16V69z"/>
-              <path class="a-bolt" d="m159 68-13 19h9l-2 15 14-20h-9z"/>
-              <rect class="a-panel" x="232" y="22" width="74" height="34" rx="7"/><rect class="a-panel" x="232" y="68" width="74" height="34" rx="7"/><rect class="a-panel" x="232" y="114" width="74" height="34" rx="7"/>
-              <path class="a-cyan" d="m244 39 5 5 9-10M244 85l5 5 9-10M244 131l5 5 9-10"/>
-              <path class="a-line" d="M270 39h24M270 85h20M270 131h24"/>
-            </svg>
+            <div class="demo" aria-hidden="true">
+              <div class="flow">
+                <div class="flow__in">Nueva reserva</div>
+                <i class="flow__line"></i>
+                <svg class="flow__core" viewBox="0 0 60 68"><path class="flow__hex" d="M30 2 58 18V50L30 66 2 50V18Z"/><path class="flow__bolt" transform="translate(11 14.500) scale(3.500)" d="M6 0h1.04v1.04h-1.04zM7 0h1.04v1.04h-1.04zM5 1h1.04v1.04h-1.04zM6 1h1.04v1.04h-1.04zM4 2h1.04v1.04h-1.04zM5 2h1.04v1.04h-1.04zM3 3h1.04v1.04h-1.04zM4 3h1.04v1.04h-1.04zM2 4h1.04v1.04h-1.04zM3 4h1.04v1.04h-1.04zM4 4h1.04v1.04h-1.04zM5 4h1.04v1.04h-1.04zM6 4h1.04v1.04h-1.04zM7 4h1.04v1.04h-1.04zM8 4h1.04v1.04h-1.04zM9 4h1.04v1.04h-1.04zM6 5h1.04v1.04h-1.04zM7 5h1.04v1.04h-1.04zM5 6h1.04v1.04h-1.04zM6 6h1.04v1.04h-1.04zM4 7h1.04v1.04h-1.04zM5 7h1.04v1.04h-1.04zM3 8h1.04v1.04h-1.04zM4 8h1.04v1.04h-1.04zM2 9h1.04v1.04h-1.04zM3 9h1.04v1.04h-1.04z"/></svg>
+                <i class="flow__line flow__line--out"></i>
+                <ul><li style="--s:1.3s"><svg viewBox="0 0 12 12"><path d="M2 6.500 5 9.500 10 3"/></svg>Confirmación enviada</li><li style="--s:1.8s"><svg viewBox="0 0 12 12"><path d="M2 6.500 5 9.500 10 3"/></svg>Recordatorio listo</li><li style="--s:2.3s"><svg viewBox="0 0 12 12"><path d="M2 6.500 5 9.500 10 3"/></svg>Reporte al día</li></ul>
+              </div>
+              <p class="demo__caption"><span>3</span>Los avisos salen sin que hagas nada</p>
+            </div>
             <div class="service__text">
+              <svg class="service__icon" viewBox="0 0 11 11" aria-hidden="true"><path d="M6 0h1.04v1.04h-1.04zM7 0h1.04v1.04h-1.04zM5 1h1.04v1.04h-1.04zM6 1h1.04v1.04h-1.04zM4 2h1.04v1.04h-1.04zM5 2h1.04v1.04h-1.04zM3 3h1.04v1.04h-1.04zM4 3h1.04v1.04h-1.04zM2 4h1.04v1.04h-1.04zM3 4h1.04v1.04h-1.04zM4 4h1.04v1.04h-1.04zM5 4h1.04v1.04h-1.04zM6 4h1.04v1.04h-1.04zM7 4h1.04v1.04h-1.04zM8 4h1.04v1.04h-1.04zM9 4h1.04v1.04h-1.04zM6 5h1.04v1.04h-1.04zM7 5h1.04v1.04h-1.04zM5 6h1.04v1.04h-1.04zM6 6h1.04v1.04h-1.04zM4 7h1.04v1.04h-1.04zM5 7h1.04v1.04h-1.04zM3 8h1.04v1.04h-1.04zM4 8h1.04v1.04h-1.04zM2 9h1.04v1.04h-1.04zM3 9h1.04v1.04h-1.04z"/></svg>
               <h3>Automatización</h3>
               <p>Conectamos las herramientas que ya usas para que los reportes, avisos y registros repetitivos se hagan solos.</p>
+              <a class="service__link" href="#contacto" data-service="Automatización">Quiero esto<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8H9V4.400L2.400 11 1 9.600 7.600 3H3z"/></svg></a>
             </div>
           </article>
-
           <article class="service service--wide">
             <div class="service__text">
+              <svg class="service__icon" viewBox="0 0 11 11" aria-hidden="true"><path d="M5 0h1.04v1.04h-1.04zM5 1h1.04v1.04h-1.04zM2 2h1.04v1.04h-1.04zM3 2h1.04v1.04h-1.04zM4 2h1.04v1.04h-1.04zM5 2h1.04v1.04h-1.04zM6 2h1.04v1.04h-1.04zM7 2h1.04v1.04h-1.04zM8 2h1.04v1.04h-1.04zM1 3h1.04v1.04h-1.04zM9 3h1.04v1.04h-1.04zM0 4h1.04v1.04h-1.04zM1 4h1.04v1.04h-1.04zM3 4h1.04v1.04h-1.04zM4 4h1.04v1.04h-1.04zM6 4h1.04v1.04h-1.04zM7 4h1.04v1.04h-1.04zM9 4h1.04v1.04h-1.04zM10 4h1.04v1.04h-1.04zM0 5h1.04v1.04h-1.04zM1 5h1.04v1.04h-1.04zM3 5h1.04v1.04h-1.04zM4 5h1.04v1.04h-1.04zM6 5h1.04v1.04h-1.04zM7 5h1.04v1.04h-1.04zM9 5h1.04v1.04h-1.04zM10 5h1.04v1.04h-1.04zM1 6h1.04v1.04h-1.04zM9 6h1.04v1.04h-1.04zM1 7h1.04v1.04h-1.04zM3 7h1.04v1.04h-1.04zM4 7h1.04v1.04h-1.04zM5 7h1.04v1.04h-1.04zM6 7h1.04v1.04h-1.04zM7 7h1.04v1.04h-1.04zM9 7h1.04v1.04h-1.04zM1 8h1.04v1.04h-1.04zM9 8h1.04v1.04h-1.04zM2 9h1.04v1.04h-1.04zM3 9h1.04v1.04h-1.04zM4 9h1.04v1.04h-1.04zM5 9h1.04v1.04h-1.04zM6 9h1.04v1.04h-1.04zM7 9h1.04v1.04h-1.04zM8 9h1.04v1.04h-1.04z"/></svg>
               <h3>Inteligencia artificial</h3>
               <p>Asistentes que responden a tus clientes, clasifican documentos y consultan la información de tu empresa, integrados donde ya trabajas.</p>
+              <a class="service__link" href="#contacto" data-service="Inteligencia artificial">Quiero esto<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1h8v8H9V4.400L2.400 11 1 9.600 7.600 3H3z"/></svg></a>
             </div>
-            <div class="chat" aria-hidden="true">
-              <p class="chat__in">¿Tienen citas para el jueves?</p>
-              <p class="chat__out">Sí, a las 10:00 y a las 16:30. ¿Cuál te reservo?</p>
-              <p class="chat__in">La de las 10:00, por favor.</p>
+            <div class="demo" aria-hidden="true">
+              <div class="chat">
+                <p class="chat__in" style="--s:.2s">¿Tienen citas para el jueves?</p>
+                <p class="chat__out" style="--s:1.1s" data-type="1300">Sí, a las 11:00 y a las 16:30. ¿Cuál te reservo?</p>
+                <p class="chat__in" style="--s:3.6s">La de las 11:00, por favor.</p>
+                <p class="chat__out" style="--s:4.5s" data-type="4700">Listo, te espero el jueves a las 11:00.</p>
+              </div>
+              <p class="demo__caption"><span>4</span>El asistente ya sabe qué horas quedan libres</p>
             </div>
           </article>
+          <svg class="services__wire" aria-hidden="true"><path/><path/><path/></svg>
+          <svg class="services__wire services__light" aria-hidden="true"><path/><path/><path/></svg>
         </div>
       </div>
     </section>
@@ -152,60 +168,49 @@
       <div class="wrap why">
         <div class="why__visual">
           <div class="net" id="red" role="group" aria-label="Nuestros servicios conectados en un solo equipo">
-            <svg viewBox="-55 20 590 440" aria-hidden="true">
-              <path class="w-edge" d="M240 70 387 155V325L240 410 93 325V155Z"/>
-              <path class="w-spoke" data-i="0" pathLength="100" d="M240 70L240 165"/>
-              <path class="w-spoke" data-i="1" pathLength="100" d="M387 155L305 202"/>
-              <path class="w-spoke" data-i="2" pathLength="100" d="M387 325L305 278"/>
-              <path class="w-spoke" data-i="3" pathLength="100" d="M240 410L240 315"/>
-              <path class="w-spoke" data-i="4" pathLength="100" d="M93 325L175 278"/>
-              <path class="w-spoke" data-i="5" pathLength="100" d="M93 155L175 202"/>
-              <!-- Información que viaja por la red -->
-              <path class="w-flow w-flow--halo" pathLength="600" d="M240 70 387 155V325L240 410 93 325V155Z"/>
-              <path class="w-flow" pathLength="600" d="M240 70 387 155V325L240 410 93 325V155Z"/>
-              <path class="w-pulse w-pulse--halo" data-i="0" pathLength="100" d="M240 70L240 165"/>
-              <path class="w-pulse w-pulse--halo" data-i="1" pathLength="100" d="M387 155L305 202"/>
-              <path class="w-pulse w-pulse--halo" data-i="2" pathLength="100" d="M387 325L305 278"/>
-              <path class="w-pulse w-pulse--halo" data-i="3" pathLength="100" d="M240 410L240 315"/>
-              <path class="w-pulse w-pulse--halo" data-i="4" pathLength="100" d="M93 325L175 278"/>
-              <path class="w-pulse w-pulse--halo" data-i="5" pathLength="100" d="M93 155L175 202"/>
-              <path class="w-pulse" data-i="0" pathLength="100" d="M240 70L240 165"/>
-              <path class="w-pulse" data-i="1" pathLength="100" d="M387 155L305 202"/>
-              <path class="w-pulse" data-i="2" pathLength="100" d="M387 325L305 278"/>
-              <path class="w-pulse" data-i="3" pathLength="100" d="M240 410L240 315"/>
-              <path class="w-pulse" data-i="4" pathLength="100" d="M93 325L175 278"/>
-              <path class="w-pulse" data-i="5" pathLength="100" d="M93 155L175 202"/>
-              <path class="w-burst" data-i="0" pathLength="100" d="M240 70L240 165"/>
-              <path class="w-burst" data-i="1" pathLength="100" d="M387 155L305 202"/>
-              <path class="w-burst" data-i="2" pathLength="100" d="M387 325L305 278"/>
-              <path class="w-burst" data-i="3" pathLength="100" d="M240 410L240 315"/>
-              <path class="w-burst" data-i="4" pathLength="100" d="M93 325L175 278"/>
-              <path class="w-burst" data-i="5" pathLength="100" d="M93 155L175 202"/>
-              <path class="w-core" d="m240 165 65 37v76l-65 37-65-37v-76z"/>
-              <text class="w-cs" x="240" y="262">CS</text>
+            <svg viewBox="0 0 600 570" aria-hidden="true">
+              <!-- Malla de fondo; los nodos y las líneas los dibuja js/red.js -->
+              <defs>
+                <pattern id="malla" width="69.280" height="120" patternUnits="userSpaceOnUse"><path d="M34.640 0V20M34.640 100V120M0 40 34.640 20 69.280 40V80L34.640 100 0 80Z"/></pattern>
+                <radialGradient id="malla-luz"><stop offset=".25" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+                <mask id="malla-borde"><rect width="600" height="570" fill="url(#malla-luz)"/></mask>
+              </defs>
+              <rect class="net__mesh" width="600" height="570" fill="url(#malla)" mask="url(#malla-borde)"/>
             </svg>
-            <button class="node node--up" type="button" data-i="0" style="left:50.00%;top:11.36%" aria-describedby="red-diseno"><span>Diseño</span></button>
+            <button class="node" type="button" style="left:50.00%;top:14.74%" aria-describedby="red-diseno"><span>Diseño</span></button>
             <div class="tip" role="tooltip" id="red-diseno"><strong>Diseño</strong><p>Diseñamos las pantallas de tu web o sistema y las ajustamos contigo antes de programar.</p></div>
-            <button class="node node--right" type="button" data-i="1" style="left:74.92%;top:30.68%" aria-describedby="red-web"><span>Web</span></button>
+            <button class="node" type="button" style="left:78.29%;top:31.93%" aria-describedby="red-web"><span>Web</span></button>
             <div class="tip" role="tooltip" id="red-web"><strong>Web</strong><p>Creamos landing pages, sitios corporativos y tiendas en línea rápidas y listas para el celular.</p></div>
-            <button class="node node--right-low" type="button" data-i="2" style="left:74.92%;top:69.32%" aria-describedby="red-sistemas"><span>Sistemas</span></button>
+            <button class="node" type="button" style="left:78.29%;top:66.32%" aria-describedby="red-sistemas"><span>Sistemas</span></button>
             <div class="tip" role="tooltip" id="red-sistemas"><strong>Sistemas</strong><p>Desarrollamos sistemas a medida para inventario, ventas, reservas o administración interna.</p></div>
-            <button class="node node--down" type="button" data-i="3" style="left:50.00%;top:88.64%" aria-describedby="red-datos"><span>Datos</span></button>
+            <button class="node" type="button" style="left:50.00%;top:83.51%" aria-describedby="red-datos"><span>Datos</span></button>
             <div class="tip" role="tooltip" id="red-datos"><strong>Datos</strong><p>Reunimos la información de tu negocio en una base de datos ordenada, lista para consultas y reportes.</p></div>
-            <button class="node node--left-low" type="button" data-i="4" style="left:25.08%;top:69.32%" aria-describedby="red-automatizacion"><span>Automatización</span></button>
+            <button class="node" type="button" style="left:21.71%;top:66.32%" aria-describedby="red-automatizacion"><span>Automatización</span></button>
             <div class="tip" role="tooltip" id="red-automatizacion"><strong>Automatización</strong><p>Conectamos las herramientas que ya usas para que avisos, reportes y registros se hagan solos.</p></div>
-            <button class="node node--left" type="button" data-i="5" style="left:25.08%;top:30.68%" aria-describedby="red-ia"><span>IA</span></button>
+            <button class="node" type="button" style="left:21.71%;top:31.93%" aria-describedby="red-ia"><span>IA</span></button>
             <div class="tip" role="tooltip" id="red-ia"><strong>IA</strong><p>Integramos asistentes que responden a tus clientes y consultan la información de tu empresa.</p></div>
           </div>
         </div>
         <div>
           <h2>¿Por qué elegirnos?</h2>
-          <dl class="reasons">
-            <div><dt>Todo en un solo equipo</dt><dd>Diseño, desarrollo, automatización e IA bajo el mismo techo. No tienes que coordinar a varios proveedores.</dd></div>
-            <div><dt>Primero tu negocio, después la tecnología</dt><dd>Empezamos por entender qué te quita tiempo o ventas, y elegimos las herramientas a partir de ahí.</dd></div>
-            <div><dt>Ves avances durante el proyecto</dt><dd>Revisas versiones que ya funcionan y opinas a tiempo, sin esperar a la entrega final.</dd></div>
-            <div><dt>Preparado para crecer</dt><dd>Lo que construimos hoy admite nuevas funciones mañana sin empezar de cero.</dd></div>
-          </dl>
+          <ul class="reasons">
+            <li>
+              <h3><button type="button" aria-expanded="true" aria-controls="razon-1"><svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 0h1.04v1.04h-1.04zM1 0h1.04v1.04h-1.04zM2 0h1.04v1.04h-1.04zM6 0h1.04v1.04h-1.04zM7 0h1.04v1.04h-1.04zM8 0h1.04v1.04h-1.04zM0 1h1.04v1.04h-1.04zM1 1h1.04v1.04h-1.04zM2 1h1.04v1.04h-1.04zM6 1h1.04v1.04h-1.04zM7 1h1.04v1.04h-1.04zM8 1h1.04v1.04h-1.04zM0 2h1.04v1.04h-1.04zM1 2h1.04v1.04h-1.04zM2 2h1.04v1.04h-1.04zM3 2h1.04v1.04h-1.04zM5 2h1.04v1.04h-1.04zM6 2h1.04v1.04h-1.04zM7 2h1.04v1.04h-1.04zM8 2h1.04v1.04h-1.04zM2 3h1.04v1.04h-1.04zM3 3h1.04v1.04h-1.04zM4 3h1.04v1.04h-1.04zM5 3h1.04v1.04h-1.04zM6 3h1.04v1.04h-1.04zM3 4h1.04v1.04h-1.04zM4 4h1.04v1.04h-1.04zM5 4h1.04v1.04h-1.04zM2 5h1.04v1.04h-1.04zM3 5h1.04v1.04h-1.04zM4 5h1.04v1.04h-1.04zM5 5h1.04v1.04h-1.04zM6 5h1.04v1.04h-1.04zM0 6h1.04v1.04h-1.04zM1 6h1.04v1.04h-1.04zM2 6h1.04v1.04h-1.04zM3 6h1.04v1.04h-1.04zM5 6h1.04v1.04h-1.04zM6 6h1.04v1.04h-1.04zM7 6h1.04v1.04h-1.04zM8 6h1.04v1.04h-1.04zM0 7h1.04v1.04h-1.04zM1 7h1.04v1.04h-1.04zM2 7h1.04v1.04h-1.04zM6 7h1.04v1.04h-1.04zM7 7h1.04v1.04h-1.04zM8 7h1.04v1.04h-1.04zM0 8h1.04v1.04h-1.04zM1 8h1.04v1.04h-1.04zM2 8h1.04v1.04h-1.04zM6 8h1.04v1.04h-1.04zM7 8h1.04v1.04h-1.04zM8 8h1.04v1.04h-1.04z"/></svg>Todo en un solo equipo</button></h3>
+              <div class="reasons__answer" id="razon-1"><p>Diseño, desarrollo, automatización e IA bajo el mismo techo. No tienes que coordinar a varios proveedores.</p></div>
+            </li>
+            <li>
+              <h3><button type="button" aria-expanded="true" aria-controls="razon-2"><svg viewBox="0 0 9 9" aria-hidden="true"><path d="M1 0h1.04v1.04h-1.04zM2 0h1.04v1.04h-1.04zM3 0h1.04v1.04h-1.04zM4 0h1.04v1.04h-1.04zM5 0h1.04v1.04h-1.04zM6 0h1.04v1.04h-1.04zM7 0h1.04v1.04h-1.04zM0 1h1.04v1.04h-1.04zM1 1h1.04v1.04h-1.04zM2 1h1.04v1.04h-1.04zM3 1h1.04v1.04h-1.04zM4 1h1.04v1.04h-1.04zM5 1h1.04v1.04h-1.04zM6 1h1.04v1.04h-1.04zM7 1h1.04v1.04h-1.04zM8 1h1.04v1.04h-1.04zM0 2h1.04v1.04h-1.04zM1 2h1.04v1.04h-1.04zM2 2h1.04v1.04h-1.04zM3 2h1.04v1.04h-1.04zM4 2h1.04v1.04h-1.04zM5 2h1.04v1.04h-1.04zM6 2h1.04v1.04h-1.04zM7 2h1.04v1.04h-1.04zM8 2h1.04v1.04h-1.04zM0 3h1.04v1.04h-1.04zM1 3h1.04v1.04h-1.04zM3 3h1.04v1.04h-1.04zM4 3h1.04v1.04h-1.04zM5 3h1.04v1.04h-1.04zM7 3h1.04v1.04h-1.04zM8 3h1.04v1.04h-1.04zM1 4h1.04v1.04h-1.04zM7 4h1.04v1.04h-1.04zM1 5h1.04v1.04h-1.04zM3 5h1.04v1.04h-1.04zM4 5h1.04v1.04h-1.04zM5 5h1.04v1.04h-1.04zM7 5h1.04v1.04h-1.04zM1 6h1.04v1.04h-1.04zM3 6h1.04v1.04h-1.04zM5 6h1.04v1.04h-1.04zM7 6h1.04v1.04h-1.04zM1 7h1.04v1.04h-1.04zM3 7h1.04v1.04h-1.04zM5 7h1.04v1.04h-1.04zM7 7h1.04v1.04h-1.04zM1 8h1.04v1.04h-1.04zM2 8h1.04v1.04h-1.04zM3 8h1.04v1.04h-1.04zM5 8h1.04v1.04h-1.04zM6 8h1.04v1.04h-1.04zM7 8h1.04v1.04h-1.04z"/></svg>Primero tu negocio, después la tecnología</button></h3>
+              <div class="reasons__answer" id="razon-2"><p>Empezamos por entender qué te quita tiempo o ventas, y elegimos las herramientas a partir de ahí.</p></div>
+            </li>
+            <li>
+              <h3><button type="button" aria-expanded="true" aria-controls="razon-3"><svg viewBox="0 0 9 9" aria-hidden="true"><path d="M7 1h1.04v1.04h-1.04zM8 1h1.04v1.04h-1.04zM6 2h1.04v1.04h-1.04zM7 2h1.04v1.04h-1.04zM8 2h1.04v1.04h-1.04zM0 3h1.04v1.04h-1.04zM1 3h1.04v1.04h-1.04zM5 3h1.04v1.04h-1.04zM6 3h1.04v1.04h-1.04zM7 3h1.04v1.04h-1.04zM0 4h1.04v1.04h-1.04zM1 4h1.04v1.04h-1.04zM2 4h1.04v1.04h-1.04zM4 4h1.04v1.04h-1.04zM5 4h1.04v1.04h-1.04zM6 4h1.04v1.04h-1.04zM1 5h1.04v1.04h-1.04zM2 5h1.04v1.04h-1.04zM3 5h1.04v1.04h-1.04zM4 5h1.04v1.04h-1.04zM5 5h1.04v1.04h-1.04zM2 6h1.04v1.04h-1.04zM3 6h1.04v1.04h-1.04zM4 6h1.04v1.04h-1.04zM3 7h1.04v1.04h-1.04z"/></svg>Ves avances durante el proyecto</button></h3>
+              <div class="reasons__answer" id="razon-3"><p>Revisas versiones que ya funcionan y opinas a tiempo, sin esperar a la entrega final.</p></div>
+            </li>
+            <li>
+              <h3><button type="button" aria-expanded="true" aria-controls="razon-4"><svg viewBox="0 0 9 9" aria-hidden="true"><path d="M7 0h1.04v1.04h-1.04zM8 0h1.04v1.04h-1.04zM7 1h1.04v1.04h-1.04zM8 1h1.04v1.04h-1.04zM4 2h1.04v1.04h-1.04zM5 2h1.04v1.04h-1.04zM7 2h1.04v1.04h-1.04zM8 2h1.04v1.04h-1.04zM4 3h1.04v1.04h-1.04zM5 3h1.04v1.04h-1.04zM7 3h1.04v1.04h-1.04zM8 3h1.04v1.04h-1.04zM4 4h1.04v1.04h-1.04zM5 4h1.04v1.04h-1.04zM7 4h1.04v1.04h-1.04zM8 4h1.04v1.04h-1.04zM1 5h1.04v1.04h-1.04zM2 5h1.04v1.04h-1.04zM4 5h1.04v1.04h-1.04zM5 5h1.04v1.04h-1.04zM7 5h1.04v1.04h-1.04zM8 5h1.04v1.04h-1.04zM1 6h1.04v1.04h-1.04zM2 6h1.04v1.04h-1.04zM4 6h1.04v1.04h-1.04zM5 6h1.04v1.04h-1.04zM7 6h1.04v1.04h-1.04zM8 6h1.04v1.04h-1.04zM1 7h1.04v1.04h-1.04zM2 7h1.04v1.04h-1.04zM4 7h1.04v1.04h-1.04zM5 7h1.04v1.04h-1.04zM7 7h1.04v1.04h-1.04zM8 7h1.04v1.04h-1.04z"/></svg>Preparado para crecer</button></h3>
+              <div class="reasons__answer" id="razon-4"><p>Lo que construimos hoy admite nuevas funciones mañana sin empezar de cero.</p></div>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
@@ -217,24 +222,40 @@
           <h2>De la idea a la entrega</h2>
           <p>Cinco etapas. En cada una sabes qué estamos haciendo y qué recibes.</p>
         </div>
+        <div class="route">
         <ol class="steps">
-          <li><h3>1. Idea</h3><p>Conversamos sobre tu negocio, el problema y lo que quieres lograr.</p><p class="steps__out">Recibes un objetivo claro</p></li>
-          <li><h3>2. Propuesta</h3><p>Definimos alcance, tiempos y costo antes de escribir código.</p><p class="steps__out">Recibes un plan por escrito</p></li>
-          <li><h3>3. Diseño</h3><p>Damos forma a las pantallas y las ajustamos contigo.</p><p class="steps__out">Recibes un diseño aprobado</p></li>
-          <li><h3>4. Desarrollo</h3><p>Construimos por partes y probamos cada una.</p><p class="steps__out">Recibes avances que funcionan</p></li>
-          <li><h3>5. Entrega</h3><p>Publicamos, te enseñamos a usarlo y resolvemos dudas.</p><p class="steps__out">Recibes tu proyecto en marcha</p></li>
+          <li>
+            <div class="shot"><svg viewBox="0 0 200 140" aria-hidden="true"><rect class="shot__bg" x=".75" y=".75" width="198.500" height="138.500" rx="4"/><rect class="fly s-cyan" style="--x:50px;--y:0px;--s:0.00s" x="75" y="34" width="9" height="9"/><rect class="fly s-cyan" style="--x:-42px;--y:24px;--s:0.01s" x="85" y="34" width="9" height="9"/><rect class="fly s-cyan" style="--x:6px;--y:-40px;--s:0.02s" x="95" y="34" width="9" height="9"/><rect class="fly s-cyan" style="--x:43px;--y:35px;--s:0.04s" x="105" y="34" width="9" height="9"/><rect class="fly s-cyan" style="--x:-77px;--y:-8px;--s:0.05s" x="115" y="34" width="9" height="9"/><rect class="fly s-cyan" style="--x:46px;--y:-18px;--s:0.06s" x="65" y="44" width="9" height="9"/><rect class="fly s-cyan" style="--x:-16px;--y:37px;--s:0.07s" x="125" y="44" width="9" height="9"/><rect class="fly s-cyan" style="--x:-32px;--y:-38px;--s:0.08s" x="55" y="54" width="9" height="9"/><rect class="fly s-cyan" style="--x:71px;--y:16px;--s:0.10s" x="135" y="54" width="9" height="9"/><rect class="fly s-cyan" style="--x:-49px;--y:13px;--s:0.11s" x="55" y="64" width="9" height="9"/><rect class="fly s-hot" style="--x:25px;--y:-34px;--s:0.12s" x="85" y="64" width="9" height="9"/><rect class="fly s-hot" style="--x:20px;--y:40px;--s:0.13s" x="95" y="64" width="9" height="9"/><rect class="fly s-hot" style="--x:-64px;--y:-23px;--s:0.14s" x="105" y="64" width="9" height="9"/><rect class="fly s-cyan" style="--x:50px;--y:-7px;--s:0.16s" x="135" y="64" width="9" height="9"/><rect class="fly s-cyan" style="--x:-33px;--y:29px;--s:0.17s" x="55" y="74" width="9" height="9"/><rect class="fly s-hot" style="--x:-8px;--y:-40px;--s:0.18s" x="95" y="74" width="9" height="9"/><rect class="fly s-cyan" style="--x:55px;--y:29px;--s:0.19s" x="135" y="74" width="9" height="9"/><rect class="fly s-cyan" style="--x:-79px;--y:2px;--s:0.20s" x="65" y="84" width="9" height="9"/><rect class="fly s-hot" style="--x:40px;--y:-24px;--s:0.22s" x="95" y="84" width="9" height="9"/><rect class="fly s-cyan" style="--x:-3px;--y:39px;--s:0.23s" x="125" y="84" width="9" height="9"/><rect class="fly s-cyan" style="--x:-45px;--y:-33px;--s:0.24s" x="75" y="94" width="9" height="9"/><rect class="fly s-hot" style="--x:76px;--y:6px;--s:0.25s" x="95" y="94" width="9" height="9"/><rect class="fly s-cyan" style="--x:-44px;--y:19px;--s:0.26s" x="115" y="94" width="9" height="9"/><rect class="fly s-blue" style="--x:13px;--y:-37px;--s:0.28s" x="85" y="106" width="9" height="9"/><rect class="fly s-blue" style="--x:34px;--y:37px;--s:0.29s" x="95" y="106" width="9" height="9"/><rect class="fly s-blue" style="--x:-71px;--y:-14px;--s:0.30s" x="105" y="106" width="9" height="9"/><rect class="fly s-blue" style="--x:47px;--y:-14px;--s:0.31s" x="85" y="116" width="9" height="9"/><rect class="fly s-blue" style="--x:-23px;--y:34px;--s:0.32s" x="95" y="116" width="9" height="9"/><rect class="fly s-blue" style="--x:-22px;--y:-39px;--s:0.34s" x="105" y="116" width="9" height="9"/><path class="shot__bar" d="M1 18.500h198"/><path class="shot__dots" d="M9 7h5v5h-5zM18 7h5v5h-5zM27 7h5v5h-5z"/></svg></div>
+            <h3><span class="steps__num">1</span> Idea</h3><p>Conversamos sobre tu negocio, el problema y lo que quieres lograr.</p><p class="steps__out">Recibes un objetivo claro</p></li>
+          <li>
+            <div class="shot"><svg viewBox="0 0 200 140" aria-hidden="true"><rect class="shot__bg" x=".75" y=".75" width="198.500" height="138.500" rx="4"/><path class="s-sheet" d="M46 26h108v106h-108z"/><rect class="grow s-white" style="--s:0.10s" x="58" y="36" width="46" height="6"/><path class="draw s-check" style="--s:0.35s" pathLength="1" d="M58 57l3 3 6-7"/><rect class="grow s-dim" style="--s:0.30s" x="74" y="54" width="62" height="4"/><path class="draw s-check" style="--s:0.57s" pathLength="1" d="M58 72l3 3 6-7"/><rect class="grow s-dim" style="--s:0.52s" x="74" y="69" width="50" height="4"/><path class="draw s-check" style="--s:0.79s" pathLength="1" d="M58 87l3 3 6-7"/><rect class="grow s-dim" style="--s:0.74s" x="74" y="84" width="68" height="4"/><rect class="grow s-dim" style="--s:0.95s" x="58" y="104" width="30" height="4"/><rect class="grow s-blue" style="--s:1.05s" x="58" y="113" width="42" height="8"/><g class="pop" style="--s:1.35s"><circle class="s-cyan" cx="142" cy="116" r="15"/><path class="s-mark" d="M135 116l5 5 9-10"/></g><path class="shot__bar" d="M1 18.500h198"/><path class="shot__dots" d="M9 7h5v5h-5zM18 7h5v5h-5zM27 7h5v5h-5z"/></svg></div>
+            <h3><span class="steps__num">2</span> Propuesta</h3><p>Definimos alcance, tiempos y costo antes de escribir código.</p><p class="steps__out">Recibes un plan por escrito</p></li>
+          <li>
+            <div class="shot"><svg viewBox="0 0 200 140" aria-hidden="true"><rect class="shot__bg" x=".75" y=".75" width="198.500" height="138.500" rx="4"/><path class="draw s-wire" style="--s:0.10s" pathLength="1" d="M14 27h22v7h-22zM140 30h12M157 30h12M174 30h12"/><path class="draw s-wire" style="--s:0.26s" pathLength="1" d="M14 46h76v9h-76z"/><path class="draw s-wire" style="--s:0.42s" pathLength="1" d="M14 64h70M14 71h58"/><path class="draw s-wire" style="--s:0.58s" pathLength="1" d="M14 82h42v13h-42z"/><path class="draw s-wire" style="--s:0.74s" pathLength="1" d="M112 42h74v54h-74zM112 42l74 54M186 42l-74 54"/><path class="draw s-wire" style="--s:0.90s" pathLength="1" d="M14 106h52v22h-52zM74 106h52v22h-52zM134 106h52v22h-52z"/><path class="pop s-cursor" style="--s:1.20s" d="M50 88v18l5-4 3 7 4-2-3-6h6z"/><path class="shot__bar" d="M1 18.500h198"/><path class="shot__dots" d="M9 7h5v5h-5zM18 7h5v5h-5zM27 7h5v5h-5z"/></svg></div>
+            <h3><span class="steps__num">3</span> Diseño</h3><p>Damos forma a las pantallas y las ajustamos contigo.</p><p class="steps__out">Recibes un diseño aprobado</p></li>
+          <li>
+            <div class="shot"><svg viewBox="0 0 200 140" aria-hidden="true"><rect class="shot__bg" x=".75" y=".75" width="198.500" height="138.500" rx="4"/><rect class="s-num" x="11" y="29.0" width="5" height="5"/><rect class="grow s-blue" style="--s:0.10s" x="24" y="29.0" width="22" height="5"/><rect class="grow s-white" style="--s:0.19s" x="50" y="29.0" width="34" height="5"/><rect class="s-num" x="11" y="41.5" width="5" height="5"/><rect class="grow s-cyan" style="--s:0.28s" x="34" y="41.5" width="30" height="5"/><rect class="grow s-dim" style="--s:0.37s" x="68" y="41.5" width="48" height="5"/><rect class="s-num" x="11" y="54.0" width="5" height="5"/><rect class="grow s-blue" style="--s:0.46s" x="34" y="54.0" width="18" height="5"/><rect class="grow s-cyan" style="--s:0.55s" x="56" y="54.0" width="40" height="5"/><rect class="grow s-dim" style="--s:0.64s" x="100" y="54.0" width="26" height="5"/><rect class="s-num" x="11" y="66.5" width="5" height="5"/><rect class="grow s-white" style="--s:0.73s" x="44" y="66.5" width="54" height="5"/><rect class="s-num" x="11" y="79.0" width="5" height="5"/><rect class="grow s-cyan" style="--s:0.82s" x="44" y="79.0" width="26" height="5"/><rect class="grow s-dim" style="--s:0.91s" x="74" y="79.0" width="60" height="5"/><rect class="s-num" x="11" y="91.5" width="5" height="5"/><rect class="grow s-blue" style="--s:1.00s" x="44" y="91.5" width="38" height="5"/><rect class="grow s-white" style="--s:1.09s" x="86" y="91.5" width="22" height="5"/><rect class="s-num" x="11" y="104.0" width="5" height="5"/><rect class="grow s-cyan" style="--s:1.18s" x="34" y="104.0" width="16" height="5"/><rect class="s-num" x="11" y="116.5" width="5" height="5"/><rect class="grow s-blue" style="--s:1.27s" x="24" y="116.5" width="14" height="5"/><rect class="caret" x="42" y="114.5" width="5" height="9"/><path class="shot__bar" d="M1 18.500h198"/><path class="shot__dots" d="M9 7h5v5h-5zM18 7h5v5h-5zM27 7h5v5h-5z"/></svg></div>
+            <h3><span class="steps__num">4</span> Desarrollo</h3><p>Construimos por partes y probamos cada una.</p><p class="steps__out">Recibes avances que funcionan</p></li>
+          <li>
+            <div class="shot"><svg viewBox="0 0 200 140" aria-hidden="true"><defs><linearGradient id="g-web" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a2244"/><stop offset="1" stop-color="#0c4a78"/></linearGradient></defs><rect class="shot__bg" x=".75" y=".75" width="198.500" height="138.500" rx="4"/><g class="pop" style="--s:0.10s"><rect x="1" y="19" width="198" height="120" fill="url(#g-web)"/></g><rect class="grow s-cyan" style="--s:0.25s" x="14" y="27" width="22" height="7"/><rect class="grow s-white" style="--s:0.30s" x="140" y="29" width="12" height="3"/><rect class="grow s-white" style="--s:0.35s" x="157" y="29" width="12" height="3"/><rect class="grow s-white" style="--s:0.40s" x="174" y="29" width="12" height="3"/><rect class="grow s-white" style="--s:0.45s" x="14" y="45" width="76" height="8"/><rect class="grow s-cyan" style="--s:0.55s" x="14" y="57" width="54" height="8"/><rect class="grow s-dim" style="--s:0.65s" x="14" y="71" width="64" height="3"/><rect class="grow s-dim" style="--s:0.70s" x="14" y="77" width="50" height="3"/><rect class="grow s-cyan" style="--s:0.80s" x="14" y="86" width="42" height="11"/><g class="pop" style="--s:0.90s"><path fill="#bff3ff" d="M149 40l25 14-25 14-25-14z"/><path fill="#1483b8" d="M124 54l25 14v29l-25-14z"/><path fill="#1be4ff" d="M174 54l-25 14v29l25-14z"/></g><g class="pop" style="--s:1.05s"><rect class="s-card" x="14" y="106" width="52" height="22"/><rect class="s-cyan" x="20" y="112" width="8" height="8"/><rect class="s-dim" x="33" y="112" width="26" height="3"/><rect class="s-dim" x="33" y="118" width="18" height="3"/></g><g class="pop" style="--s:1.15s"><rect class="s-card" x="74" y="106" width="52" height="22"/><rect class="s-cyan" x="80" y="112" width="8" height="8"/><rect class="s-dim" x="93" y="112" width="26" height="3"/><rect class="s-dim" x="93" y="118" width="18" height="3"/></g><g class="pop" style="--s:1.25s"><rect class="s-card" x="134" y="106" width="52" height="22"/><rect class="s-cyan" x="140" y="112" width="8" height="8"/><rect class="s-dim" x="153" y="112" width="26" height="3"/><rect class="s-dim" x="153" y="118" width="18" height="3"/></g><path class="shot__bar" d="M1 18.500h198"/><path class="shot__dots" d="M9 7h5v5h-5zM18 7h5v5h-5zM27 7h5v5h-5z"/></svg></div>
+            <h3><span class="steps__num">5</span> Entrega</h3><p>Publicamos, te enseñamos a usarlo y resolvemos dudas.</p><p class="steps__out">Recibes tu proyecto en marcha</p></li>
         </ol>
+        <span class="route__pulse" aria-hidden="true"></span>
+        </div>
       </div>
     </section>
 
     <!-- 6. SOBRE NOSOTROS -->
     <section class="section section--deep" id="nosotros">
       <div class="wrap">
-        <h2 class="about__title">Unimos múltiples habilidades y tecnologías en un solo lugar</h2>
-        <div class="about">
-          <p class="about__intro">Crowded Skill Studio es un estudio de desarrollo de software. Nuestro nombre dice cómo trabajamos: muchas habilidades reunidas alrededor de un mismo proyecto, desde una landing page hasta un sistema completo con IA.</p>
-          <div><h3>Misión</h3><p>Ayudar a los negocios a trabajar mejor con soluciones digitales claras, útiles y hechas a su medida.</p></div>
-          <div><h3>Visión</h3><p>Ser el estudio al que las empresas acuden cuando quieren convertir una idea en tecnología que funciona.</p></div>
+        <div class="unite">
+          <h2 class="about__title">Unimos múltiples habilidades y tecnologías en un solo lugar</h2>
+          <div class="about">
+            <p class="about__intro">Crowded Skill Studio es un estudio de desarrollo de software. Nuestro nombre dice cómo trabajamos: muchas habilidades reunidas alrededor de un mismo proyecto, desde una landing page hasta un sistema completo con IA.</p>
+            <div><h3>Misión</h3><p>Ayudar a los negocios a trabajar mejor con soluciones digitales claras, útiles y hechas a su medida.</p></div>
+            <div><h3>Visión</h3><p>Ser el estudio al que las empresas acuden cuando quieren convertir una idea en tecnología que funciona.</p></div>
+          </div>
+          <canvas class="unite__cube" id="union" aria-hidden="true"></canvas>
         </div>
         <div class="team">
           <h3>El equipo</h3>
@@ -253,60 +274,55 @@
         <div class="head head--side">
           <h2>Tecnologías con las que trabajamos</h2>
           <p>Elegimos la combinación según lo que tu proyecto necesita.</p>
-          <div class="tower" id="torre" aria-hidden="true">
-            <svg viewBox="50 20 300 372">
-              <!-- Entrega -->
-              <g class="slab" style="--k:0"><g class="slab__body" data-i="4">
-                <path class="slab__side" d="M70 310 200 372 330 310V323L200 385 70 323ZM200 372V385"/>
-                <path class="slab__top" d="M200 248 330 310 200 372 70 310Z"/>
-                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 310)" d="M-28 2-8 22 28-20"/>
-                <path class="slab__flash" d="M200 248 330 310 200 372 70 310Z"/>
-              </g></g>
-              <!-- Automatización e IA -->
-              <g class="slab" style="--k:1"><g class="slab__body" data-i="3">
-                <path class="slab__side" d="M70 255 200 317 330 255V268L200 330 70 268ZM200 317V330"/>
-                <path class="slab__top" d="M200 193 330 255 200 317 70 255Z"/>
-                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 255)" d="M6-32-22 6H-2L-8 32 22-8H2Z"/>
-                <path class="slab__flash" d="M200 193 330 255 200 317 70 255Z"/>
-              </g></g>
-              <!-- Datos -->
-              <g class="slab" style="--k:2"><g class="slab__body" data-i="2">
-                <path class="slab__side" d="M70 200 200 262 330 200V213L200 275 70 213ZM200 262V275"/>
-                <path class="slab__top" d="M200 138 330 200 200 262 70 200Z"/>
-                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 200)" d="M-30-26H30V26H-30ZM-30-8H30M-30 9H30M-8-26V26"/>
-                <path class="slab__flash" d="M200 138 330 200 200 262 70 200Z"/>
-              </g></g>
-              <!-- Servidor -->
-              <g class="slab" style="--k:3"><g class="slab__body" data-i="1">
-                <path class="slab__side" d="M70 145 200 207 330 145V158L200 220 70 158ZM200 207V220"/>
-                <path class="slab__top" d="M200 83 330 145 200 207 70 145Z"/>
-                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 145)" d="M-30-26H30V-4H-30ZM-30 6H30V28H-30ZM-19-15H-9M-19 17H-9"/>
-                <path class="slab__flash" d="M200 83 330 145 200 207 70 145Z"/>
-              </g></g>
-              <!-- Interfaz -->
-              <g class="slab" style="--k:4"><g class="slab__body" data-i="0">
-                <path class="slab__side" d="M70 90 200 152 330 90V103L200 165 70 103ZM200 152V165"/>
-                <path class="slab__top" d="M200 28 330 90 200 152 70 90Z"/>
-                <path class="slab__glyph" transform="matrix(1.3 .62 -1.3 .62 200 90)" d="M-30-26H30V26H-30ZM-30-11H30"/>
-                <path class="slab__flash" d="M200 28 330 90 200 152 70 90Z"/>
-              </g></g>
-              <!-- Pulsos que suben y bajan por las esquinas -->
-              <g class="tower__wires">
-                <path class="rail" pathLength="100" d="M70 90V310"/>
-                <path class="rail" pathLength="100" d="M200 165V385"/>
-                <path class="rail" pathLength="100" d="M330 90V310"/>
-                <path class="beam" pathLength="100" d="M70 90V310"/>
-                <path class="beam" pathLength="100" d="M200 165V385"/>
-                <path class="beam" pathLength="100" d="M330 90V310"/>
-              </g>
-              <!-- Zonas sensibles fijas: no se mueven con las placas -->
-              <path class="slab-hit" data-i="4" d="M200 248 330 310V323L200 385 70 323V310Z"/>
-              <path class="slab-hit" data-i="3" d="M200 193 330 255V268L200 330 70 268V255Z"/>
-              <path class="slab-hit" data-i="2" d="M200 138 330 200V213L200 275 70 213V200Z"/>
-              <path class="slab-hit" data-i="1" d="M200 83 330 145V158L200 220 70 158V145Z"/>
-              <path class="slab-hit" data-i="0" d="M200 28 330 90V103L200 165 70 103V90Z"/>
-            </svg>
-          </div>
+        </div>
+        <div class="tower" id="torre" aria-hidden="true">
+          <svg viewBox="0 0 300 710">
+            <g class="tower__wires"><path class="rail" d="M20 654V206L102 90"/><path class="rail" d="M280 654V206L198 90"/></g>
+            <!-- Entrega: contenedores listos para salir -->
+            <g class="slab" style="--k:0"><g class="slab__body" data-i="4">
+              <path class="slab__side" d="M20 654L150 702 280 654V666L150 714 20 666ZM150 702V714"/><path class="slab__top" d="M150.0 606.0L280.0 654.0L150.0 702.0L20.0 654.0Z"/><path class="slab__grid" d="M150.0 611.8L264.4 654.0L150.0 696.2L35.6 654.0Z"/>
+              <path class="slab__flash" d="M150.0 606.0L280.0 654.0L150.0 702.0L20.0 654.0Z"/>
+              <g class="slab__art"><path class="d-l" d="M111.0 634.7L189.0 663.5L189.0 640.5L111.0 611.7Z"/><path class="d-r" d="M189.0 663.5L215.0 653.9L215.0 630.9L189.0 640.5Z"/><path class="d-t" d="M137.0 602.1L215.0 630.9L189.0 640.5L111.0 611.7Z"/><path class="o-rib" d="M122.1 635.8L122.1 618.8"/><path class="o-rib" d="M133.3 639.9L133.3 622.9"/><path class="o-rib" d="M144.4 644.1L144.4 627.1"/><path class="o-rib" d="M155.6 648.2L155.6 631.2"/><path class="o-rib" d="M166.7 652.3L166.7 635.3"/><path class="o-rib" d="M177.9 656.4L177.9 639.4"/><path class="o-rib" d="M202.0 656.7L202.0 637.7"/><path class="o-l" d="M87.6 651.0L165.6 679.8L165.6 656.8L87.6 628.0Z"/><path class="o-r" d="M165.6 679.8L191.6 670.2L191.6 647.2L165.6 656.8Z"/><path class="o-t" d="M113.6 618.4L191.6 647.2L165.6 656.8L87.6 628.0Z"/><path class="o-rib" d="M98.7 652.2L98.7 635.2"/><path class="o-rib" d="M109.9 656.3L109.9 639.3"/><path class="o-rib" d="M121.0 660.4L121.0 643.4"/><path class="o-rib" d="M132.2 664.5L132.2 647.5"/><path class="o-rib" d="M143.3 668.6L143.3 651.6"/><path class="o-rib" d="M154.5 672.7L154.5 655.7"/><path class="o-rib" d="M178.6 673.0L178.6 654.0"/><path class="o-l" d="M100.6 617.5L172.1 643.9L172.1 620.9L100.6 594.5Z"/><path class="o-r" d="M172.1 643.9L199.4 633.8L199.4 610.8L172.1 620.9Z"/><path class="o-t" d="M127.9 584.4L199.4 610.8L172.1 620.9L100.6 594.5Z"/><path class="o-rib" d="M110.8 618.3L110.8 601.3"/><path class="o-rib" d="M121.0 622.0L121.0 605.0"/><path class="o-rib" d="M131.2 625.8L131.2 608.8"/><path class="o-rib" d="M141.5 629.6L141.5 612.6"/><path class="o-rib" d="M151.7 633.3L151.7 616.3"/><path class="o-rib" d="M161.9 637.1L161.9 620.1"/><path class="o-rib" d="M185.8 636.8L185.8 617.8"/></g>
+            </g></g>
+            <!-- Automatización e IA: chip -->
+            <g class="slab" style="--k:1"><g class="slab__body" data-i="3">
+              <path class="slab__side" d="M20 542L150 590 280 542V554L150 602 20 554ZM150 590V602"/><path class="slab__top" d="M150.0 494.0L280.0 542.0L150.0 590.0L20.0 542.0Z"/><path class="slab__grid" d="M150.0 499.8L264.4 542.0L150.0 584.2L35.6 542.0Z"/>
+              <path class="slab__flash" d="M150.0 494.0L280.0 542.0L150.0 590.0L20.0 542.0Z"/>
+              <g class="slab__art"><path class="o-pin" d="M120.1 513.7L226.7 553.0M179.9 513.7L73.3 553.0"/><path class="o-pin" d="M104.5 519.4L211.1 558.8M195.5 519.4L88.9 558.8"/><path class="o-pin" d="M88.9 525.2L195.5 564.6M211.1 525.2L104.5 564.6"/><path class="o-pin" d="M73.3 531.0L179.9 570.3M226.7 531.0L120.1 570.3"/><path class="d-l" d="M79.8 539.0L150.0 564.9L150.0 550.9L79.8 525.0Z"/><path class="d-r" d="M150.0 564.9L220.2 539.0L220.2 525.0L150.0 550.9Z"/><path class="d-t" d="M150.0 499.1L220.2 525.0L150.0 550.9L79.8 525.0Z"/><path class="o-l" d="M103.2 525.0L150.0 542.3L150.0 534.3L103.2 517.0Z"/><path class="o-r" d="M150.0 542.3L196.8 525.0L196.8 517.0L150.0 534.3Z"/><path class="o-t" d="M150.0 499.7L196.8 517.0L150.0 534.3L103.2 517.0Z"/><text class="o-ia" transform="matrix(0.65 0.24 -0.65 0.24 150 517.0)" y="17">IA</text></g>
+            </g></g>
+            <!-- Datos: discos apilados -->
+            <g class="slab" style="--k:2"><g class="slab__body" data-i="2">
+              <path class="slab__side" d="M20 430L150 478 280 430V442L150 490 20 442ZM150 478V490"/><path class="slab__top" d="M150.0 382.0L280.0 430.0L150.0 478.0L20.0 430.0Z"/><path class="slab__grid" d="M150.0 387.8L264.4 430.0L150.0 472.2L35.6 430.0Z"/>
+              <path class="slab__flash" d="M150.0 382.0L280.0 430.0L150.0 478.0L20.0 430.0Z"/>
+              <g class="slab__art"><path class="o-l" d="M56.5 416.0V428.0A28.5 10.5 0 0 0 113.5 428.0V416.0Z"/><ellipse class="o-m" cx="85.0" cy="416.0" rx="28.5" ry="10.5"/><path class="o-l" d="M56.5 400.0V412.0A28.5 10.5 0 0 0 113.5 412.0V400.0Z"/><ellipse class="o-m" cx="85.0" cy="400.0" rx="28.5" ry="10.5"/><path class="o-l" d="M56.5 384.0V396.0A28.5 10.5 0 0 0 113.5 396.0V384.0Z"/><ellipse class="o-t" cx="85.0" cy="384.0" rx="28.5" ry="10.5"/><path class="o-l" d="M186.5 416.0V428.0A28.5 10.5 0 0 0 243.5 428.0V416.0Z"/><ellipse class="o-m" cx="215.0" cy="416.0" rx="28.5" ry="10.5"/><path class="o-l" d="M186.5 400.0V412.0A28.5 10.5 0 0 0 243.5 412.0V400.0Z"/><ellipse class="o-m" cx="215.0" cy="400.0" rx="28.5" ry="10.5"/><path class="o-l" d="M186.5 384.0V396.0A28.5 10.5 0 0 0 243.5 396.0V384.0Z"/><ellipse class="o-t" cx="215.0" cy="384.0" rx="28.5" ry="10.5"/><path class="o-l" d="M121.5 424.6V436.6A28.5 10.5 0 0 0 178.5 436.6V424.6Z"/><ellipse class="o-m" cx="150.0" cy="424.6" rx="28.5" ry="10.5"/><path class="o-l" d="M121.5 408.6V420.6A28.5 10.5 0 0 0 178.5 420.6V408.6Z"/><ellipse class="o-t" cx="150.0" cy="408.6" rx="28.5" ry="10.5"/></g>
+            </g></g>
+            <!-- Servidor: gabinetes -->
+            <g class="slab" style="--k:3"><g class="slab__body" data-i="1">
+              <path class="slab__side" d="M20 318L150 366 280 318V330L150 378 20 330ZM150 366V378"/><path class="slab__top" d="M150.0 270.0L280.0 318.0L150.0 366.0L20.0 318.0Z"/><path class="slab__grid" d="M150.0 275.8L264.4 318.0L150.0 360.2L35.6 318.0Z"/>
+              <path class="slab__flash" d="M150.0 270.0L280.0 318.0L150.0 366.0L20.0 318.0Z"/>
+              <g class="slab__art"><path class="d-l" d="M90.2 306.4L114.9 315.5L114.9 263.5L90.2 254.4Z"/><path class="d-r" d="M114.9 315.5L151.3 302.1L151.3 250.1L114.9 263.5Z"/><path class="d-t" d="M126.6 241.0L151.3 250.1L114.9 263.5L90.2 254.4Z"/><path class="o-l" d="M92.8 300.4L112.3 307.6L112.3 300.6L92.8 293.4Z"/><path class="o-w" d="M94.8 299.1L98.0 300.3L98.0 297.3L94.8 296.1Z"/><path class="o-l" d="M92.8 289.4L112.3 296.6L112.3 289.6L92.8 282.4Z"/><path class="o-t" d="M94.8 288.1L98.0 289.3L98.0 286.3L94.8 285.1Z"/><path class="o-l" d="M92.8 278.4L112.3 285.6L112.3 278.6L92.8 271.4Z"/><path class="o-t" d="M94.8 277.1L98.0 278.3L98.0 275.3L94.8 274.1Z"/><path class="o-l" d="M92.8 267.4L112.3 274.6L112.3 267.6L92.8 260.4Z"/><path class="o-w" d="M94.8 266.1L98.0 267.3L98.0 264.3L94.8 263.1Z"/><path class="d-l" d="M120.1 317.4L144.8 326.6L144.8 274.6L120.1 265.4Z"/><path class="d-r" d="M144.8 326.6L181.2 313.1L181.2 261.1L144.8 274.6Z"/><path class="d-t" d="M156.5 252.0L181.2 261.1L144.8 274.6L120.1 265.4Z"/><path class="o-l" d="M122.7 311.4L142.2 318.6L142.2 311.6L122.7 304.4Z"/><path class="o-t" d="M124.7 310.1L127.9 311.3L127.9 308.3L124.7 307.1Z"/><path class="o-l" d="M122.7 300.4L142.2 307.6L142.2 300.6L122.7 293.4Z"/><path class="o-t" d="M124.7 299.1L127.9 300.3L127.9 297.3L124.7 296.1Z"/><path class="o-l" d="M122.7 289.4L142.2 296.6L142.2 289.6L122.7 282.4Z"/><path class="o-w" d="M124.7 288.1L127.9 289.3L127.9 286.3L124.7 285.1Z"/><path class="o-l" d="M122.7 278.4L142.2 285.6L142.2 278.6L122.7 271.4Z"/><path class="o-t" d="M124.7 277.1L127.9 278.3L127.9 275.3L124.7 274.1Z"/><path class="d-l" d="M150.0 328.5L174.7 337.6L174.7 285.6L150.0 276.5Z"/><path class="d-r" d="M174.7 337.6L211.1 324.2L211.1 272.2L174.7 285.6Z"/><path class="d-t" d="M186.4 263.0L211.1 272.2L174.7 285.6L150.0 276.5Z"/><path class="o-l" d="M152.6 322.4L172.1 329.6L172.1 322.6L152.6 315.4Z"/><path class="o-t" d="M154.6 321.2L157.8 322.4L157.8 319.4L154.6 318.2Z"/><path class="o-l" d="M152.6 311.4L172.1 318.6L172.1 311.6L152.6 304.4Z"/><path class="o-w" d="M154.6 310.2L157.8 311.4L157.8 308.4L154.6 307.2Z"/><path class="o-l" d="M152.6 300.4L172.1 307.6L172.1 300.6L152.6 293.4Z"/><path class="o-t" d="M154.6 299.2L157.8 300.4L157.8 297.4L154.6 296.2Z"/><path class="o-l" d="M152.6 289.4L172.1 296.6L172.1 289.6L152.6 282.4Z"/><path class="o-t" d="M154.6 288.2L157.8 289.4L157.8 286.4L154.6 285.2Z"/></g>
+            </g></g>
+            <!-- Interfaz: navegador y celular -->
+            <g class="slab" style="--k:4"><g class="slab__body" data-i="0">
+              <path class="slab__side" d="M20 206L150 254 280 206V218L150 266 20 218ZM150 254V266"/><path class="slab__top" d="M150.0 158.0L280.0 206.0L150.0 254.0L20.0 206.0Z"/><path class="slab__grid" d="M150.0 163.8L264.4 206.0L150.0 248.2L35.6 206.0Z"/>
+              <path class="slab__flash" d="M150.0 158.0L280.0 206.0L150.0 254.0L20.0 206.0Z"/>
+              <g class="slab__art"><path class="d-l" d="M103.2 184.7L190.3 216.9L190.3 160.9L103.2 128.7Z"/><path class="d-r" d="M190.3 216.9L196.8 214.5L196.8 158.5L190.3 160.9Z"/><path class="d-t" d="M109.7 126.3L196.8 158.5L190.3 160.9L103.2 128.7Z"/><path class="o-t" d="M103.2 137.7L190.3 169.9L190.3 160.9L103.2 128.7Z"/><path class="d-l" d="M107.1 136.7L110.3 137.9L110.3 133.9L107.1 132.7Z"/><path class="d-l" d="M112.3 138.6L115.5 139.8L115.5 135.8L112.3 134.6Z"/><path class="d-l" d="M117.5 140.5L120.8 141.7L120.8 137.7L117.5 136.5Z"/><path class="o-w" d="M111.0 151.6L144.8 164.1L144.8 159.1L111.0 146.6Z"/><path class="o-t" d="M111.0 159.6L137.0 169.2L137.0 165.2L111.0 155.6Z"/><path class="o-m" d="M111.0 166.6L140.9 177.6L140.9 174.6L111.0 163.6Z"/><path class="o-t" d="M111.0 179.6L127.9 185.8L127.9 177.8L111.0 171.6Z"/><path class="o-l" d="M153.9 193.4L182.5 204.0L182.5 173.0L153.9 162.4Z"/><path class="o-t" d="M161.7 188.3L174.7 193.1L174.7 178.1L161.7 173.3Z"/><path class="d-l" d="M146.1 226.6L160.4 231.8L160.4 193.8L146.1 188.6Z"/><path class="d-r" d="M160.4 231.8L164.3 230.4L164.3 192.4L160.4 193.8Z"/><path class="d-t" d="M150.0 187.1L164.3 192.4L160.4 193.8L146.1 188.6Z"/><path class="o-t" d="M148.1 199.3L158.4 203.1L158.4 197.1L148.1 193.3Z"/><path class="o-m" d="M148.1 207.3L158.4 211.1L158.4 207.1L148.1 203.3Z"/><path class="o-m" d="M148.1 214.3L155.2 216.9L155.2 212.9L148.1 210.3Z"/></g>
+            </g></g>
+            <!-- Cima: el cubo CS del logo, alimentado por todos los pisos -->
+            <g class="slab" style="--k:5"><g class="cap" transform="translate(92 -2)">
+              <path class="cap__body" d="M58 8 106 36V92L58 120 10 92V36Z"/>
+              <path class="cap__edge" d="M58 8 34 36 10 36M58 8 82 36 106 36M34 36H82M58 120 34 92 10 92M58 120 82 92 106 92M34 92H82M34 36 10 64 34 92M82 36 106 64 82 92"/>
+              <path class="cap__cs" d="M54 51H39L32 58V70L39 77H54"/><path class="cap__cs" d="M85 51H69L64 56V60L68 64H80L84 68V72L79 77H63"/>
+              <g class="cap__dots"><circle cx="58" cy="8" r="4.500"/><circle cx="106" cy="36" r="4.500"/><circle cx="106" cy="92" r="4.500"/><circle cx="58" cy="120" r="4.500"/><circle cx="10" cy="92" r="4.500"/><circle cx="10" cy="36" r="4.500"/></g>
+            </g></g>
+            <g class="tower__wires"><path class="beam" pathLength="100" d="M20 654V206L102 90"/><path class="beam" pathLength="100" d="M280 654V206L198 90"/></g>
+            <!-- Zonas sensibles fijas: no se mueven con las placas -->
+            <path class="slab-hit" data-i="4" d="M20 654L70 635V604H230V635L280 654V666L150 714 20 666Z"/>
+            <path class="slab-hit" data-i="3" d="M20 542L70 523V492H230V523L280 542V554L150 602 20 554Z"/>
+            <path class="slab-hit" data-i="2" d="M20 430L70 411V380H230V411L280 430V442L150 490 20 442Z"/>
+            <path class="slab-hit" data-i="1" d="M20 318L70 299V268H230V299L280 318V330L150 378 20 330Z"/>
+            <path class="slab-hit" data-i="0" d="M20 206L70 187V156H230V187L280 206V218L150 266 20 218Z"/>
+          </svg>
         </div>
         <dl class="stack">
           <div><dt>Interfaz</dt><dd><span>HTML y CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span></dd></div>
@@ -325,7 +341,6 @@
           <h2>Cuéntanos qué quieres construir</h2>
           <p class="contact__lead">Con unas líneas basta para empezar. Si aún no tienes todo definido, lo aclaramos juntos.</p>
           <ul class="channels">
-            <li><a data-channel="whatsapp"><svg class="icon"><use href="#i-chat"/></svg><span><strong>WhatsApp</strong><span data-value>Número por confirmar</span></span></a></li>
             <li><a data-channel="instagram"><svg class="icon"><use href="#i-insta"/></svg><span><strong>Instagram</strong><span data-value>@crowded.skill</span></span></a></li>
           </ul>
         </div>
@@ -362,7 +377,6 @@
       </nav>
       <div class="footer__contact">
         <h2>Contacto</h2>
-        <a data-channel="whatsapp" data-optional><span data-value></span></a>
         <a data-channel="instagram">Instagram</a>
         <a href="#contacto">Formulario</a>
       </div>
@@ -380,8 +394,11 @@
     </svg>
   </a>
 
-  <script src="js/config.js"></script>
-  <script src="js/escena.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/config.js?v=9"></script>
+  <script src="js/escena.js?v=9"></script>
+  <script src="js/servicios.js?v=9"></script>
+  <script src="js/red.js?v=9"></script>
+  <script src="js/nosotros.js?v=9"></script>
+  <script src="js/main.js?v=9"></script>
 </body>
 </html>
