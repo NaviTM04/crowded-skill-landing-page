@@ -64,7 +64,12 @@
     { p: [[0.69, 0.92], [0.742, 0.84], [0.787, 0.88], [0.819, 0.79], [0.856, 0.765], [0.889, 0.63], [0.937, 0.51], [1.02, 0.58], [0.92, 0.69]], t: [[1, 3, 2], [5, 6, 8]], e: [[0, 1], [0, 2], [1, 2], [1, 3], [2, 4], [3, 4], [4, 5], [5, 6], [6, 7], [5, 8], [8, 7], [4, 7]] },
     { p: [[0.83, 1.03], [0.872, 0.92], [0.964, 0.955], [1.02, 0.77]], t: [[1, 2, 3]], e: [[0, 1], [1, 2], [2, 3], [1, 3]] },
   ];
-  const DUST = Array.from({ length: 26 }, (_, i) => [(i * 0.6180339) % 1, (i * 0.7548776 + 0.1) % 1, 2 + (i % 5) * 1.4]);
+  /* Cubos que flotan alrededor del principal: [x, y, tamaño], en unidades del cubo */
+  const WIRE = [[-1.72, -1.42, 0.27], [1.78, 1.38, 0.31], [-1.5, 1.42, 0.21]];
+  const BITS = Array.from({ length: 30 }, (_, i) => {
+    const a = i * 2.39996, r = 1.5 + ((i * 0.6180339) % 1) * 0.75;
+    return [Math.cos(a) * r, Math.sin(a) * r * 0.95, 0.034 + (i % 4) * 0.011];
+  });
 
   const drawNets = (t) => {
     for (const [n, net] of NETS.entries()) {
@@ -91,10 +96,37 @@
       ctx.stroke();
       P.forEach(([x, y], i) => spark(x, y, i % 3 === 2 ? 15 : 10, 0.95));
     }
-    for (const [x, y, r] of DUST) {
-      if (x < 0.52 || narrow) continue;
-      spark(x * W, y * H, r + 2, 0.45 + 0.35 * Math.sin(t * 0.8 + x * 40));
-    }
+  };
+
+  const drawFloating = (t) => {
+    BITS.forEach(([x, y, k], i) => {
+      const s = S * k;
+      const px = cx + x * S + Math.sin(t * 0.4 + i) * S * 0.04;
+      const py = cy + y * S + Math.cos(t * 0.5 + i * 1.9) * S * 0.07;
+      const w = s * 0.87, h = s * 0.5, light = 0.45 + (i % 3) * 0.25;
+      // Cara superior, izquierda y derecha, cada una con su luz.
+      const faces = [
+        [[0, -s], [w, -h], [0, 0], [-w, -h], "190,244,255", 0.95],
+        [[-w, -h], [0, 0], [0, s], [-w, h], "40,150,225", 0.6],
+        [[w, -h], [0, 0], [0, s], [w, h], "90,200,245", 0.75],
+      ];
+      for (const [p, q, u, v, rgb, alpha] of faces) {
+        ctx.fillStyle = `rgba(${rgb},${alpha * light})`;
+        ctx.beginPath();
+        ctx.moveTo(px + p[0], py + p[1]);
+        for (const c of [q, u, v]) ctx.lineTo(px + c[0], py + c[1]);
+        ctx.fill();
+      }
+    });
+    WIRE.forEach(([x, y, k], i) => {
+      const a = 0.6 + Math.sin(t * 0.3 + i * 2) * 0.5, ca = Math.cos(a), sa = Math.sin(a);
+      const ox = cx + x * S, oy = cy + y * S + Math.sin(t * 0.45 + i * 2.2) * S * 0.07;
+      const P = V.map(([vx, vy, vz]) => {
+        const z = -vx * sa + vz * ca;
+        return [ox + (vx * ca + vz * sa) * S * k, oy + (vy * 0.87 + z * 0.5) * S * k];
+      });
+      for (const [m, n] of E) line(P[m], P[n], 0.5);
+    });
   };
 
   const drawRing = (t, front) => {
@@ -166,6 +198,7 @@
     ctx.globalAlpha = 1;
     // Reflejo en el suelo
     ctx.drawImage(glow, cx - S * 1.5, cy + S * 1.88, S * 3, S * 0.24);
+    drawFloating(t);
     drawRing(t, false);
     drawCube(t);
     drawRing(t, true);
